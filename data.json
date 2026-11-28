@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:29:24+00:00",
+  "generated_at": "2026-11-28T23:47:26+00:00",
   "current_gameweek": 12,
   "next_gameweek": 13,
   "next_deadline": "2026-12-01T18:30:00Z",
@@ -1022,7 +1022,7 @@
         "gw": 12,
         "manager": "Charles Lesmana",
         "team": "Les Intouchables",
-        "points": 17
+        "points": 42
       }
     ],
     "main": [
@@ -1096,7 +1096,7 @@
         "gw": 12,
         "manager": "Charles Lesmana",
         "team": "Les Intouchables",
-        "points": 17
+        "points": 42
       }
     ]
   },
