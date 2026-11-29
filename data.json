@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:09:23+00:00",
+  "generated_at": "2026-11-29T17:35:24+00:00",
   "current_gameweek": 12,
   "next_gameweek": 13,
   "next_deadline": "2026-12-01T18:30:00Z",
@@ -770,8 +770,8 @@
         "manager": "Anoop Vaswani",
         "team": "Beer Kings",
         "entry_id": 3624633,
-        "total": 632,
-        "event_total": 53
+        "total": 631,
+        "event_total": 52
       },
       {
         "rank": 59,
