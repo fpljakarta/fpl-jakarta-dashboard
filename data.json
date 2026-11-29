@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:17:33+00:00",
+  "generated_at": "2026-11-29T21:20:04+00:00",
   "current_gameweek": 12,
   "next_gameweek": 13,
   "next_deadline": "2026-12-01T18:30:00Z",
@@ -192,8 +192,8 @@
         "manager": "Lavesh Punjabi",
         "team": "Punjabi United",
         "entry_id": 20654,
-        "total": 713,
-        "event_total": 62
+        "total": 715,
+        "event_total": 64
       },
       {
         "rank": 21,
@@ -246,8 +246,8 @@
         "manager": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
         "entry_id": 5408140,
-        "total": 636,
-        "event_total": 30
+        "total": 638,
+        "event_total": 32
       }
     ],
     "main": [
@@ -604,21 +604,21 @@
       },
       {
         "rank": 40,
+        "last_rank": 47,
+        "manager": "Lavesh Punjabi",
+        "team": "Punjabi United",
+        "entry_id": 20654,
+        "total": 715,
+        "event_total": 64
+      },
+      {
+        "rank": 41,
         "last_rank": 48,
         "manager": "Gajendra Khand",
         "team": "Gajendra united",
         "entry_id": 835924,
         "total": 713,
         "event_total": 64
-      },
-      {
-        "rank": 41,
-        "last_rank": 47,
-        "manager": "Lavesh Punjabi",
-        "team": "Punjabi United",
-        "entry_id": 20654,
-        "total": 713,
-        "event_total": 62
       },
       {
         "rank": 42,
@@ -761,8 +761,8 @@
         "manager": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
         "entry_id": 5408140,
-        "total": 636,
-        "event_total": 30
+        "total": 638,
+        "event_total": 32
       },
       {
         "rank": 58,
