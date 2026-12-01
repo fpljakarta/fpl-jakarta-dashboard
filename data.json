@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:35:13+00:00",
+  "generated_at": "2026-12-01T21:09:29+00:00",
   "current_gameweek": 13,
   "next_gameweek": 14,
   "next_deadline": "2026-12-05T11:00:00Z",
@@ -183,8 +183,8 @@
         "manager": "Deepu Narwani",
         "team": "FC BOSS THA",
         "entry_id": 1657008,
-        "total": 716,
-        "event_total": 1
+        "total": 718,
+        "event_total": 3
       },
       {
         "rank": 20,
@@ -219,8 +219,8 @@
         "manager": "Jonathan Lobo",
         "team": "Jonathan's Team",
         "entry_id": 14828,
-        "total": 702,
-        "event_total": 1
+        "total": 704,
+        "event_total": 3
       },
       {
         "rank": 24,
@@ -266,8 +266,8 @@
         "manager": "Draking Ngaditono",
         "team": "Enerzy",
         "entry_id": 2552235,
-        "total": 799,
-        "event_total": 1
+        "total": 801,
+        "event_total": 3
       },
       {
         "rank": 2,
@@ -275,8 +275,8 @@
         "manager": "Akshay Melwani",
         "team": "Test",
         "entry_id": 6889469,
-        "total": 799,
-        "event_total": 1
+        "total": 801,
+        "event_total": 3
       },
       {
         "rank": 4,
@@ -352,21 +352,21 @@
       },
       {
         "rank": 12,
+        "last_rank": 13,
+        "manager": "Paras Lalwani",
+        "team": "FC Pain Chaud",
+        "entry_id": 679630,
+        "total": 775,
+        "event_total": 3
+      },
+      {
+        "rank": 13,
         "last_rank": 12,
         "manager": "Xerxis Desai",
         "team": "Bay City Ballers",
         "entry_id": 29071,
         "total": 774,
         "event_total": 0
-      },
-      {
-        "rank": 13,
-        "last_rank": 13,
-        "manager": "Paras Lalwani",
-        "team": "FC Pain Chaud",
-        "entry_id": 679630,
-        "total": 773,
-        "event_total": 1
       },
       {
         "rank": 14,
@@ -599,8 +599,8 @@
         "manager": "Deepu Narwani",
         "team": "FC BOSS THA",
         "entry_id": 1657008,
-        "total": 716,
-        "event_total": 1
+        "total": 718,
+        "event_total": 3
       },
       {
         "rank": 40,
@@ -658,6 +658,15 @@
       },
       {
         "rank": 46,
+        "last_rank": 48,
+        "manager": "Jonathan Lobo",
+        "team": "Jonathan's Team",
+        "entry_id": 14828,
+        "total": 704,
+        "event_total": 3
+      },
+      {
+        "rank": 47,
         "last_rank": 46,
         "manager": "Hitesh Singh",
         "team": "Not Too Xabi",
@@ -666,21 +675,12 @@
         "event_total": 0
       },
       {
-        "rank": 47,
+        "rank": 48,
         "last_rank": 47,
         "manager": "Rachman Witarlan",
         "team": "FC Milanello",
         "entry_id": 1165190,
         "total": 703,
-        "event_total": 1
-      },
-      {
-        "rank": 48,
-        "last_rank": 48,
-        "manager": "Jonathan Lobo",
-        "team": "Jonathan's Team",
-        "entry_id": 14828,
-        "total": 702,
         "event_total": 1
       },
       {
