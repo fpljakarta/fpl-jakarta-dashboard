@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:43:33+00:00",
+  "generated_at": "2026-12-02T08:39:14+00:00",
   "current_gameweek": 13,
   "next_gameweek": 14,
   "next_deadline": "2026-12-05T11:00:00Z",
@@ -21,8 +21,8 @@
         "manager": "Sanchit Suri",
         "team": "WinterisHere!",
         "entry_id": 72045,
-        "total": 839,
-        "event_total": 5
+        "total": 844,
+        "event_total": 10
       },
       {
         "rank": 2,
@@ -257,8 +257,8 @@
         "manager": "Sanchit Suri",
         "team": "WinterisHere!",
         "entry_id": 72045,
-        "total": 839,
-        "event_total": 5
+        "total": 844,
+        "event_total": 10
       },
       {
         "rank": 2,
@@ -280,6 +280,15 @@
       },
       {
         "rank": 4,
+        "last_rank": 5,
+        "manager": "Bharat Lakhwani",
+        "team": "Bpl",
+        "entry_id": 5717595,
+        "total": 803,
+        "event_total": 10
+      },
+      {
+        "rank": 5,
         "last_rank": 2,
         "manager": "Siddarth Kaul",
         "team": "sidskids",
@@ -288,31 +297,22 @@
         "event_total": 0
       },
       {
-        "rank": 5,
-        "last_rank": 5,
-        "manager": "Bharat Lakhwani",
-        "team": "Bpl",
-        "entry_id": 5717595,
-        "total": 798,
-        "event_total": 5
+        "rank": 6,
+        "last_rank": 8,
+        "manager": "Chiraag Keswani",
+        "team": "Ckeswani's XI",
+        "entry_id": 248046,
+        "total": 793,
+        "event_total": 10
       },
       {
-        "rank": 6,
+        "rank": 7,
         "last_rank": 6,
         "manager": "Neel Dadlani",
         "team": "NDFC",
         "entry_id": 1427203,
         "total": 792,
         "event_total": 0
-      },
-      {
-        "rank": 7,
-        "last_rank": 8,
-        "manager": "Chiraag Keswani",
-        "team": "Ckeswani's XI",
-        "entry_id": 248046,
-        "total": 788,
-        "event_total": 5
       },
       {
         "rank": 8,
@@ -379,6 +379,15 @@
       },
       {
         "rank": 15,
+        "last_rank": 21,
+        "manager": "Joanda Febrian",
+        "team": "DBM FC",
+        "entry_id": 822879,
+        "total": 767,
+        "event_total": 10
+      },
+      {
+        "rank": 16,
         "last_rank": 15,
         "manager": "Nikk Kadbet",
         "team": "Anfield Legends",
@@ -387,7 +396,7 @@
         "event_total": 0
       },
       {
-        "rank": 16,
+        "rank": 17,
         "last_rank": 15,
         "manager": "Neeraj Narwani",
         "team": "Gampang Bro",
@@ -396,22 +405,13 @@
         "event_total": 0
       },
       {
-        "rank": 17,
+        "rank": 18,
         "last_rank": 17,
         "manager": "Nitin Nathani",
         "team": "Untouchables",
         "entry_id": 3721681,
         "total": 763,
         "event_total": 0
-      },
-      {
-        "rank": 18,
-        "last_rank": 21,
-        "manager": "Joanda Febrian",
-        "team": "DBM FC",
-        "entry_id": 822879,
-        "total": 762,
-        "event_total": 5
       },
       {
         "rank": 19,
@@ -442,6 +442,15 @@
       },
       {
         "rank": 22,
+        "last_rank": 26,
+        "manager": "Kevin Raymond",
+        "team": "Gunners United",
+        "entry_id": 5199728,
+        "total": 756,
+        "event_total": 10
+      },
+      {
+        "rank": 23,
         "last_rank": 22,
         "manager": "Abhishek Keswani",
         "team": "Usual Suspects",
@@ -450,7 +459,7 @@
         "event_total": 0
       },
       {
-        "rank": 23,
+        "rank": 24,
         "last_rank": 23,
         "manager": "Juzer Saify",
         "team": "JS FC",
@@ -459,7 +468,7 @@
         "event_total": 0
       },
       {
-        "rank": 24,
+        "rank": 25,
         "last_rank": 24,
         "manager": "Kunal Manwani",
         "team": "Kloppite_6",
@@ -468,22 +477,13 @@
         "event_total": 0
       },
       {
-        "rank": 25,
+        "rank": 26,
         "last_rank": 25,
         "manager": "Rayan Hamza",
         "team": "Zarks",
         "entry_id": 2805634,
         "total": 751,
         "event_total": 0
-      },
-      {
-        "rank": 26,
-        "last_rank": 26,
-        "manager": "Kevin Raymond",
-        "team": "Gunners United",
-        "entry_id": 5199728,
-        "total": 751,
-        "event_total": 5
       },
       {
         "rank": 27,
@@ -667,21 +667,21 @@
       },
       {
         "rank": 47,
-        "last_rank": 47,
-        "manager": "Rachman Witarlan",
-        "team": "FC Milanello",
-        "entry_id": 1165190,
-        "total": 704,
-        "event_total": 2
-      },
-      {
-        "rank": 48,
         "last_rank": 46,
         "manager": "Hitesh Singh",
         "team": "Not Too Xabi",
         "entry_id": 3323643,
         "total": 703,
         "event_total": 0
+      },
+      {
+        "rank": 48,
+        "last_rank": 47,
+        "manager": "Rachman Witarlan",
+        "team": "FC Milanello",
+        "entry_id": 1165190,
+        "total": 703,
+        "event_total": 1
       },
       {
         "rank": 49,
@@ -1028,7 +1028,7 @@
         "gw": 13,
         "manager": "Sanchit Suri",
         "team": "WinterisHere!",
-        "points": 0
+        "points": 9
       }
     ],
     "main": [
@@ -1108,7 +1108,7 @@
         "gw": 13,
         "manager": "Sanchit Suri",
         "team": "WinterisHere!",
-        "points": 0
+        "points": 9
       }
     ]
   },
