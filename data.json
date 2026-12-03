@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:10:12+00:00",
+  "generated_at": "2026-12-03T18:22:19+00:00",
   "current_gameweek": 13,
   "next_gameweek": 14,
   "next_deadline": "2026-12-05T11:00:00Z",
@@ -865,6 +865,14 @@
         "manager": null,
         "team": null,
         "points": null
+      },
+      {
+        "month": "Festive Fixtures",
+        "started": false,
+        "settled": false,
+        "manager": null,
+        "team": null,
+        "points": null
       }
     ],
     "main": [
@@ -942,6 +950,14 @@
       },
       {
         "month": "May",
+        "started": false,
+        "settled": false,
+        "manager": null,
+        "team": null,
+        "points": null
+      },
+      {
+        "month": "Festive Fixtures",
         "started": false,
         "settled": false,
         "manager": null,
