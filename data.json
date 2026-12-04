@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:42:55+00:00",
+  "generated_at": "2026-12-04T07:41:04+00:00",
   "current_gameweek": 13,
   "next_gameweek": 14,
   "next_deadline": "2026-12-05T11:00:00Z",
@@ -739,6 +739,15 @@
       },
       {
         "rank": 55,
+        "last_rank": 53,
+        "manager": "Jeremy Oberoi",
+        "team": "Next Season FC",
+        "entry_id": 4127500,
+        "total": 698,
+        "event_total": 30
+      },
+      {
+        "rank": 56,
         "last_rank": 56,
         "manager": "Snehanshu Gupta",
         "team": "Snaydoooo",
@@ -747,22 +756,13 @@
         "event_total": 43
       },
       {
-        "rank": 56,
+        "rank": 57,
         "last_rank": 58,
         "manager": "Anoop Vaswani",
         "team": "Beer Kings",
         "entry_id": 3624633,
         "total": 696,
         "event_total": 60
-      },
-      {
-        "rank": 56,
-        "last_rank": 53,
-        "manager": "Jeremy Oberoi",
-        "team": "Next Season FC",
-        "entry_id": 4127500,
-        "total": 696,
-        "event_total": 28
       },
       {
         "rank": 58,
@@ -1044,7 +1044,7 @@
         "gw": 13,
         "manager": "Sanchit Suri",
         "team": "WinterisHere!",
-        "points": 68
+        "points": 72
       }
     ],
     "main": [
@@ -1124,7 +1124,7 @@
         "gw": 13,
         "manager": "Sanchit Suri",
         "team": "WinterisHere!",
-        "points": 68
+        "points": 72
       }
     ]
   },
