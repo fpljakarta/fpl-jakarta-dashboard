@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T11:18:30+00:00",
-  "current_gameweek": 13,
-  "next_gameweek": 14,
-  "next_deadline": "2026-12-05T11:00:00Z",
+  "generated_at": "2026-12-05T11:37:55+00:00",
+  "current_gameweek": 14,
+  "next_gameweek": 15,
+  "next_deadline": "2026-12-12T13:30:00Z",
   "leagues": {
     "high_stakes": {
       "id": 325153,
@@ -788,39 +788,39 @@
     "high_stakes": [
       {
         "month": "August",
-        "started": false,
+        "started": true,
         "settled": true,
-        "manager": null,
-        "team": null,
-        "points": null
+        "manager": "S M",
+        "team": "I Know Nothing",
+        "points": 198
       },
       {
         "month": "September",
-        "started": false,
+        "started": true,
         "settled": true,
-        "manager": null,
-        "team": null,
-        "points": null
+        "manager": "Edward Angkasa",
+        "team": "Juvenalis",
+        "points": 207
       },
       {
         "month": "October",
-        "started": false,
+        "started": true,
         "settled": true,
-        "manager": null,
-        "team": null,
-        "points": null
+        "manager": "Sanchit Suri",
+        "team": "WinterisHere!",
+        "points": 284
       },
       {
         "month": "November",
-        "started": false,
+        "started": true,
         "settled": true,
-        "manager": null,
-        "team": null,
-        "points": null
+        "manager": "Juzer Saify",
+        "team": "JS FC",
+        "points": 175
       },
       {
         "month": "December",
-        "started": false,
+        "started": true,
         "settled": false,
         "manager": null,
         "team": null,
@@ -878,39 +878,39 @@
     "main": [
       {
         "month": "August",
-        "started": false,
+        "started": true,
         "settled": true,
-        "manager": null,
-        "team": null,
-        "points": null
+        "manager": "S M",
+        "team": "I Know Nothing",
+        "points": 198
       },
       {
         "month": "September",
-        "started": false,
+        "started": true,
         "settled": true,
-        "manager": null,
-        "team": null,
-        "points": null
+        "manager": "Edward Angkasa",
+        "team": "Juvenalis",
+        "points": 207
       },
       {
         "month": "October",
-        "started": false,
+        "started": true,
         "settled": true,
-        "manager": null,
-        "team": null,
-        "points": null
+        "manager": "Suraj Topandasani",
+        "team": "Londonal FC",
+        "points": 290
       },
       {
         "month": "November",
-        "started": false,
+        "started": true,
         "settled": true,
-        "manager": null,
-        "team": null,
-        "points": null
+        "manager": "Joanda Febrian",
+        "team": "DBM FC",
+        "points": 192
       },
       {
         "month": "December",
-        "started": false,
+        "started": true,
         "settled": false,
         "manager": null,
         "team": null,
@@ -967,11 +967,948 @@
     ]
   },
   "motw": {
-    "high_stakes": [],
-    "main": []
+    "high_stakes": [
+      {
+        "gw": 1,
+        "manager": "S M",
+        "team": "I Know Nothing",
+        "points": 79
+      },
+      {
+        "gw": 2,
+        "manager": "Sherwin Lee",
+        "team": "soteriapsalms",
+        "points": 128
+      },
+      {
+        "gw": 3,
+        "manager": "Kunal Manwani",
+        "team": "Kloppite_6",
+        "points": 67
+      },
+      {
+        "gw": 4,
+        "manager": "Xerxis Desai",
+        "team": "Bay City Ballers",
+        "points": 97
+      },
+      {
+        "gw": 5,
+        "manager": "Edward Angkasa",
+        "team": "Juvenalis",
+        "points": 67
+      },
+      {
+        "gw": 6,
+        "manager": "Vishal Lakhiani",
+        "team": "Vish Fish",
+        "points": 91
+      },
+      {
+        "gw": 7,
+        "manager": "Sanchit Suri",
+        "team": "WinterisHere!",
+        "points": 92
+      },
+      {
+        "gw": 8,
+        "manager": "Amrit Lakhiani",
+        "team": "Pomfriterole FC",
+        "points": 60
+      },
+      {
+        "gw": 9,
+        "manager": "Gautam Vassanmal",
+        "team": "GV9",
+        "points": 86
+      },
+      {
+        "gw": 10,
+        "manager": "Kunal Manwani",
+        "team": "Kloppite_6",
+        "points": 81
+      },
+      {
+        "gw": 11,
+        "manager": "Juzer Saify",
+        "team": "JS FC",
+        "points": 47
+      },
+      {
+        "gw": 12,
+        "manager": "Nikk Kadbet",
+        "team": "Anfield Legends",
+        "points": 69
+      },
+      {
+        "gw": 13,
+        "manager": "Sanchit Suri",
+        "team": "WinterisHere!",
+        "points": 72
+      },
+      {
+        "gw": 14,
+        "manager": "Sanchit Suri",
+        "team": "WinterisHere!",
+        "points": 0
+      }
+    ],
+    "main": [
+      {
+        "gw": 1,
+        "manager": "M Suudi",
+        "team": "Cakdes FPL",
+        "points": 84
+      },
+      {
+        "gw": 2,
+        "manager": "Paras Lalwani",
+        "team": "FC Pain Chaud",
+        "points": 141
+      },
+      {
+        "gw": 3,
+        "manager": "Abhishek Keswani",
+        "team": "Usual Suspects",
+        "points": 71
+      },
+      {
+        "gw": 4,
+        "manager": "Draking Ngaditono",
+        "team": "Enerzy",
+        "points": 105
+      },
+      {
+        "gw": 5,
+        "manager": "Edward Angkasa",
+        "team": "Juvenalis",
+        "points": 67
+      },
+      {
+        "gw": 6,
+        "manager": "Suraj Topandasani",
+        "team": "Londonal FC",
+        "points": 92
+      },
+      {
+        "gw": 7,
+        "manager": "Sanchit Suri",
+        "team": "WinterisHere!",
+        "points": 92
+      },
+      {
+        "gw": 8,
+        "manager": "Jasvin Seera",
+        "team": "Seera Squad",
+        "points": 76
+      },
+      {
+        "gw": 9,
+        "manager": "Gautam Vassanmal",
+        "team": "GV9",
+        "points": 86
+      },
+      {
+        "gw": 10,
+        "manager": "Joanda Febrian",
+        "team": "DBM FC",
+        "points": 101
+      },
+      {
+        "gw": 11,
+        "manager": "Joanda Febrian",
+        "team": "DBM FC",
+        "points": 52
+      },
+      {
+        "gw": 12,
+        "manager": "Nikk Kadbet",
+        "team": "Anfield Legends",
+        "points": 69
+      },
+      {
+        "gw": 13,
+        "manager": "Sanchit Suri",
+        "team": "WinterisHere!",
+        "points": 72
+      },
+      {
+        "gw": 14,
+        "manager": "Sanchit Suri",
+        "team": "WinterisHere!",
+        "points": 0
+      }
+    ]
   },
   "values": {
-    "high_stakes": [],
-    "main": []
+    "high_stakes": [
+      {
+        "entry_id": 503301,
+        "manager": "Juzer Saify",
+        "team": "JS FC",
+        "gw": 14,
+        "value": 106.0,
+        "bank": 1.6,
+        "change": -0.1
+      },
+      {
+        "entry_id": 72045,
+        "manager": "Sanchit Suri",
+        "team": "WinterisHere!",
+        "gw": 14,
+        "value": 106.0,
+        "bank": 4.2,
+        "change": 0.3
+      },
+      {
+        "entry_id": 6104023,
+        "manager": "Prashan Harjani",
+        "team": "Pineapple Delight",
+        "gw": 14,
+        "value": 105.4,
+        "bank": 2.4,
+        "change": 0.3
+      },
+      {
+        "entry_id": 3391935,
+        "manager": "Amrit Lakhiani",
+        "team": "Pomfriterole FC",
+        "gw": 14,
+        "value": 105.2,
+        "bank": 0.2,
+        "change": 0.2
+      },
+      {
+        "entry_id": 479311,
+        "manager": "Sagar Paleja",
+        "team": "Jai Shree Krishna",
+        "gw": 14,
+        "value": 105.2,
+        "bank": 2.9,
+        "change": 0.4
+      },
+      {
+        "entry_id": 24602,
+        "manager": "Gautam Vassanmal",
+        "team": "GV9",
+        "gw": 14,
+        "value": 104.9,
+        "bank": 1.0,
+        "change": -0.1
+      },
+      {
+        "entry_id": 29071,
+        "manager": "Xerxis Desai",
+        "team": "Bay City Ballers",
+        "gw": 14,
+        "value": 104.6,
+        "bank": 1.0,
+        "change": 0.2
+      },
+      {
+        "entry_id": 9279,
+        "manager": "Nikk Kadbet",
+        "team": "Anfield Legends",
+        "gw": 14,
+        "value": 104.5,
+        "bank": 0.6,
+        "change": -0.1
+      },
+      {
+        "entry_id": 1004009,
+        "manager": "Prakash Mahtani",
+        "team": "400K Redemption Arc",
+        "gw": 14,
+        "value": 104.3,
+        "bank": 2.6,
+        "change": 0.0
+      },
+      {
+        "entry_id": 863474,
+        "manager": "Neeraj Narwani",
+        "team": "Gampang Bro",
+        "gw": 14,
+        "value": 104.2,
+        "bank": 5.2,
+        "change": 0.4
+      },
+      {
+        "entry_id": 693910,
+        "manager": "Sherwin Lee",
+        "team": "soteriapsalms",
+        "gw": 14,
+        "value": 104.2,
+        "bank": 3.2,
+        "change": -0.1
+      },
+      {
+        "entry_id": 338097,
+        "manager": "Charles Lesmana",
+        "team": "Les Intouchables",
+        "gw": 14,
+        "value": 104.1,
+        "bank": 0.5,
+        "change": 0.0
+      },
+      {
+        "entry_id": 171383,
+        "manager": "Dayne De Melo",
+        "team": "Gross Misconduct",
+        "gw": 14,
+        "value": 103.9,
+        "bank": 4.7,
+        "change": 0.1
+      },
+      {
+        "entry_id": 20654,
+        "manager": "Lavesh Punjabi",
+        "team": "Punjabi United",
+        "gw": 14,
+        "value": 103.9,
+        "bank": 3.5,
+        "change": -0.3
+      },
+      {
+        "entry_id": 3712006,
+        "manager": "Kunal Manwani",
+        "team": "Kloppite_6",
+        "gw": 14,
+        "value": 103.7,
+        "bank": 0.0,
+        "change": 0.0
+      },
+      {
+        "entry_id": 3331264,
+        "manager": "Sanjay Morani",
+        "team": "Xisco Inferno FC",
+        "gw": 14,
+        "value": 103.6,
+        "bank": 0.1,
+        "change": 0.0
+      },
+      {
+        "entry_id": 1440618,
+        "manager": "Vishal Lakhiani",
+        "team": "Vish Fish",
+        "gw": 14,
+        "value": 103.6,
+        "bank": 0.3,
+        "change": -0.3
+      },
+      {
+        "entry_id": 1657008,
+        "manager": "Deepu Narwani",
+        "team": "FC BOSS THA",
+        "gw": 14,
+        "value": 103.5,
+        "bank": 6.3,
+        "change": 0.2
+      },
+      {
+        "entry_id": 2123666,
+        "manager": "Karan Khosla",
+        "team": "Jinja's Safari",
+        "gw": 14,
+        "value": 103.2,
+        "bank": 0.5,
+        "change": -0.3
+      },
+      {
+        "entry_id": 2202,
+        "manager": "S M",
+        "team": "I Know Nothing",
+        "gw": 14,
+        "value": 103.0,
+        "bank": 0.3,
+        "change": 0.0
+      },
+      {
+        "entry_id": 2849972,
+        "manager": "Prashant Chainani",
+        "team": "HighOnHouse",
+        "gw": 14,
+        "value": 102.7,
+        "bank": 0.5,
+        "change": -0.6
+      },
+      {
+        "entry_id": 371869,
+        "manager": "Edward Angkasa",
+        "team": "Juvenalis",
+        "gw": 14,
+        "value": 102.5,
+        "bank": 3.6,
+        "change": -0.4
+      },
+      {
+        "entry_id": 3080011,
+        "manager": "Mohit Mirpuri",
+        "team": "LION CITY BALLERS",
+        "gw": 14,
+        "value": 102.0,
+        "bank": 0.2,
+        "change": -0.2
+      },
+      {
+        "entry_id": 5408140,
+        "manager": "Gaurav Yadav",
+        "team": "Quantom of Tzolis",
+        "gw": 14,
+        "value": 101.9,
+        "bank": 6.8,
+        "change": -0.4
+      },
+      {
+        "entry_id": 4712875,
+        "manager": "joachim chia",
+        "team": "brotatogyokeres",
+        "gw": 14,
+        "value": 101.9,
+        "bank": 2.0,
+        "change": -0.5
+      },
+      {
+        "entry_id": 14828,
+        "manager": "Jonathan Lobo",
+        "team": "Jonathan's Team",
+        "gw": 14,
+        "value": 100.4,
+        "bank": 0.8,
+        "change": -0.7
+      }
+    ],
+    "main": [
+      {
+        "entry_id": 503301,
+        "manager": "Juzer Saify",
+        "team": "JS FC",
+        "gw": 14,
+        "value": 106.0,
+        "bank": 1.6,
+        "change": -0.1
+      },
+      {
+        "entry_id": 72045,
+        "manager": "Sanchit Suri",
+        "team": "WinterisHere!",
+        "gw": 14,
+        "value": 106.0,
+        "bank": 4.2,
+        "change": 0.3
+      },
+      {
+        "entry_id": 11184,
+        "manager": "Siddarth Kaul",
+        "team": "sidskids",
+        "gw": 14,
+        "value": 105.6,
+        "bank": 2.0,
+        "change": 0.2
+      },
+      {
+        "entry_id": 6104023,
+        "manager": "Prashan Harjani",
+        "team": "Pineapple Delight",
+        "gw": 14,
+        "value": 105.4,
+        "bank": 2.4,
+        "change": 0.3
+      },
+      {
+        "entry_id": 3391935,
+        "manager": "Amrit Lakhiani",
+        "team": "Pomfriterole FC",
+        "gw": 14,
+        "value": 105.2,
+        "bank": 0.2,
+        "change": 0.2
+      },
+      {
+        "entry_id": 479311,
+        "manager": "Sagar Paleja",
+        "team": "Jai Shree Krishna",
+        "gw": 14,
+        "value": 105.2,
+        "bank": 2.9,
+        "change": 0.4
+      },
+      {
+        "entry_id": 822879,
+        "manager": "Joanda Febrian",
+        "team": "DBM FC",
+        "gw": 14,
+        "value": 105.0,
+        "bank": 1.3,
+        "change": 0.5
+      },
+      {
+        "entry_id": 24602,
+        "manager": "Gautam Vassanmal",
+        "team": "GV9",
+        "gw": 14,
+        "value": 104.9,
+        "bank": 1.0,
+        "change": -0.1
+      },
+      {
+        "entry_id": 679630,
+        "manager": "Paras Lalwani",
+        "team": "FC Pain Chaud",
+        "gw": 14,
+        "value": 104.7,
+        "bank": 0.1,
+        "change": 0.0
+      },
+      {
+        "entry_id": 26047,
+        "manager": "Abhishek Keswani",
+        "team": "Usual Suspects",
+        "gw": 14,
+        "value": 104.6,
+        "bank": 0.1,
+        "change": -0.3
+      },
+      {
+        "entry_id": 29071,
+        "manager": "Xerxis Desai",
+        "team": "Bay City Ballers",
+        "gw": 14,
+        "value": 104.6,
+        "bank": 1.0,
+        "change": 0.2
+      },
+      {
+        "entry_id": 835924,
+        "manager": "Gajendra Khand",
+        "team": "Gajendra united",
+        "gw": 14,
+        "value": 104.5,
+        "bank": 7.1,
+        "change": -0.3
+      },
+      {
+        "entry_id": 9279,
+        "manager": "Nikk Kadbet",
+        "team": "Anfield Legends",
+        "gw": 14,
+        "value": 104.5,
+        "bank": 0.6,
+        "change": -0.1
+      },
+      {
+        "entry_id": 1427203,
+        "manager": "Neel Dadlani",
+        "team": "NDFC",
+        "gw": 14,
+        "value": 104.3,
+        "bank": 0.8,
+        "change": -0.1
+      },
+      {
+        "entry_id": 1004009,
+        "manager": "Prakash Mahtani",
+        "team": "400K Redemption Arc",
+        "gw": 14,
+        "value": 104.3,
+        "bank": 2.6,
+        "change": 0.0
+      },
+      {
+        "entry_id": 863474,
+        "manager": "Neeraj Narwani",
+        "team": "Gampang Bro",
+        "gw": 14,
+        "value": 104.2,
+        "bank": 5.2,
+        "change": 0.4
+      },
+      {
+        "entry_id": 693910,
+        "manager": "Sherwin Lee",
+        "team": "soteriapsalms",
+        "gw": 14,
+        "value": 104.2,
+        "bank": 3.2,
+        "change": -0.1
+      },
+      {
+        "entry_id": 338097,
+        "manager": "Charles Lesmana",
+        "team": "Les Intouchables",
+        "gw": 14,
+        "value": 104.1,
+        "bank": 0.5,
+        "change": 0.0
+      },
+      {
+        "entry_id": 6889469,
+        "manager": "Akshay Melwani",
+        "team": "Test",
+        "gw": 14,
+        "value": 104.0,
+        "bank": 1.9,
+        "change": 0.2
+      },
+      {
+        "entry_id": 248046,
+        "manager": "Chiraag Keswani",
+        "team": "Ckeswani's XI",
+        "gw": 14,
+        "value": 104.0,
+        "bank": 6.2,
+        "change": 0.3
+      },
+      {
+        "entry_id": 8019077,
+        "manager": "Michael Kenneth",
+        "team": "Pool4life",
+        "gw": 14,
+        "value": 104.0,
+        "bank": 3.5,
+        "change": 0.2
+      },
+      {
+        "entry_id": 431772,
+        "manager": "Suraj Topandasani",
+        "team": "Londonal FC",
+        "gw": 14,
+        "value": 104.0,
+        "bank": 2.3,
+        "change": -0.2
+      },
+      {
+        "entry_id": 171383,
+        "manager": "Dayne De Melo",
+        "team": "Gross Misconduct",
+        "gw": 14,
+        "value": 103.9,
+        "bank": 4.7,
+        "change": 0.1
+      },
+      {
+        "entry_id": 2552235,
+        "manager": "Draking Ngaditono",
+        "team": "Enerzy",
+        "gw": 14,
+        "value": 103.9,
+        "bank": 1.9,
+        "change": 0.2
+      },
+      {
+        "entry_id": 20654,
+        "manager": "Lavesh Punjabi",
+        "team": "Punjabi United",
+        "gw": 14,
+        "value": 103.9,
+        "bank": 3.5,
+        "change": -0.3
+      },
+      {
+        "entry_id": 3986012,
+        "manager": "Rahul Nanwani",
+        "team": "Rahul Nanwani FC",
+        "gw": 14,
+        "value": 103.8,
+        "bank": 0.0,
+        "change": 0.0
+      },
+      {
+        "entry_id": 3712006,
+        "manager": "Kunal Manwani",
+        "team": "Kloppite_6",
+        "gw": 14,
+        "value": 103.7,
+        "bank": 0.0,
+        "change": 0.0
+      },
+      {
+        "entry_id": 3331264,
+        "manager": "Sanjay Morani",
+        "team": "Xisco Inferno FC",
+        "gw": 14,
+        "value": 103.6,
+        "bank": 0.1,
+        "change": 0.0
+      },
+      {
+        "entry_id": 1440618,
+        "manager": "Vishal Lakhiani",
+        "team": "Vish Fish",
+        "gw": 14,
+        "value": 103.6,
+        "bank": 0.3,
+        "change": -0.3
+      },
+      {
+        "entry_id": 1657008,
+        "manager": "Deepu Narwani",
+        "team": "FC BOSS THA",
+        "gw": 14,
+        "value": 103.5,
+        "bank": 6.3,
+        "change": 0.2
+      },
+      {
+        "entry_id": 3323643,
+        "manager": "Hitesh Singh",
+        "team": "Not Too Xabi",
+        "gw": 14,
+        "value": 103.5,
+        "bank": 3.0,
+        "change": -0.3
+      },
+      {
+        "entry_id": 754628,
+        "manager": "Indar Dhaliwal",
+        "team": "Daylight Brobbery",
+        "gw": 14,
+        "value": 103.5,
+        "bank": 3.2,
+        "change": 0.4
+      },
+      {
+        "entry_id": 3721681,
+        "manager": "Nitin Nathani",
+        "team": "Untouchables",
+        "gw": 14,
+        "value": 103.3,
+        "bank": 1.2,
+        "change": 0.5
+      },
+      {
+        "entry_id": 2123666,
+        "manager": "Karan Khosla",
+        "team": "Jinja's Safari",
+        "gw": 14,
+        "value": 103.2,
+        "bank": 0.5,
+        "change": -0.3
+      },
+      {
+        "entry_id": 4294662,
+        "manager": "Ashwin Mulani",
+        "team": "Balon D'orgu",
+        "gw": 14,
+        "value": 103.0,
+        "bank": 2.9,
+        "change": 0.0
+      },
+      {
+        "entry_id": 1165190,
+        "manager": "Rachman Witarlan",
+        "team": "FC Milanello",
+        "gw": 14,
+        "value": 103.0,
+        "bank": 2.8,
+        "change": -0.2
+      },
+      {
+        "entry_id": 2202,
+        "manager": "S M",
+        "team": "I Know Nothing",
+        "gw": 14,
+        "value": 103.0,
+        "bank": 0.3,
+        "change": 0.0
+      },
+      {
+        "entry_id": 3435396,
+        "manager": "Sagar Sadarangani",
+        "team": "cole me palmer",
+        "gw": 14,
+        "value": 103.0,
+        "bank": 0.3,
+        "change": 0.0
+      },
+      {
+        "entry_id": 2934189,
+        "manager": "Hitesh Mahbubani",
+        "team": "Goalbusters",
+        "gw": 14,
+        "value": 102.8,
+        "bank": 0.0,
+        "change": -0.2
+      },
+      {
+        "entry_id": 3005141,
+        "manager": "Win Win",
+        "team": "Kalimasada FC",
+        "gw": 14,
+        "value": 102.8,
+        "bank": 0.5,
+        "change": -0.3
+      },
+      {
+        "entry_id": 2849972,
+        "manager": "Prashant Chainani",
+        "team": "HighOnHouse",
+        "gw": 14,
+        "value": 102.7,
+        "bank": 0.5,
+        "change": -0.6
+      },
+      {
+        "entry_id": 4111970,
+        "manager": "Rishabh Mehta",
+        "team": "PepMasterclass",
+        "gw": 14,
+        "value": 102.7,
+        "bank": 0.2,
+        "change": -0.2
+      },
+      {
+        "entry_id": 6552691,
+        "manager": "Jevesh Vatvani",
+        "team": "YNWA",
+        "gw": 14,
+        "value": 102.6,
+        "bank": 0.0,
+        "change": 0.2
+      },
+      {
+        "entry_id": 5199728,
+        "manager": "Kevin Raymond",
+        "team": "Gunners United",
+        "gw": 14,
+        "value": 102.6,
+        "bank": 3.8,
+        "change": 0.1
+      },
+      {
+        "entry_id": 3822923,
+        "manager": "Rohan Kalwani",
+        "team": "-4 Builds Carrickter",
+        "gw": 14,
+        "value": 102.6,
+        "bank": 3.3,
+        "change": -0.1
+      },
+      {
+        "entry_id": 371869,
+        "manager": "Edward Angkasa",
+        "team": "Juvenalis",
+        "gw": 14,
+        "value": 102.5,
+        "bank": 3.6,
+        "change": -0.4
+      },
+      {
+        "entry_id": 5717595,
+        "manager": "Bharat Lakhwani",
+        "team": "Bpl",
+        "gw": 14,
+        "value": 102.4,
+        "bank": 0.1,
+        "change": 0.2
+      },
+      {
+        "entry_id": 1257763,
+        "manager": "Ajay Yeleswaram",
+        "team": "Relegated",
+        "gw": 14,
+        "value": 102.3,
+        "bank": 3.5,
+        "change": -0.1
+      },
+      {
+        "entry_id": 3080011,
+        "manager": "Mohit Mirpuri",
+        "team": "LION CITY BALLERS",
+        "gw": 14,
+        "value": 102.0,
+        "bank": 0.2,
+        "change": -0.2
+      },
+      {
+        "entry_id": 2805634,
+        "manager": "Rayan Hamza",
+        "team": "Zarks",
+        "gw": 14,
+        "value": 102.0,
+        "bank": 0.2,
+        "change": -0.1
+      },
+      {
+        "entry_id": 5408140,
+        "manager": "Gaurav Yadav",
+        "team": "Quantom of Tzolis",
+        "gw": 14,
+        "value": 101.9,
+        "bank": 6.8,
+        "change": -0.4
+      },
+      {
+        "entry_id": 4712875,
+        "manager": "joachim chia",
+        "team": "brotatogyokeres",
+        "gw": 14,
+        "value": 101.9,
+        "bank": 2.0,
+        "change": -0.5
+      },
+      {
+        "entry_id": 4127500,
+        "manager": "Jeremy Oberoi",
+        "team": "Next Season FC",
+        "gw": 14,
+        "value": 101.5,
+        "bank": 1.2,
+        "change": -0.4
+      },
+      {
+        "entry_id": 6175948,
+        "manager": "Snehanshu Gupta",
+        "team": "Snaydoooo",
+        "gw": 14,
+        "value": 101.0,
+        "bank": 1.3,
+        "change": -0.1
+      },
+      {
+        "entry_id": 17640,
+        "manager": "M Suudi",
+        "team": "Cakdes FPL",
+        "gw": 14,
+        "value": 100.7,
+        "bank": 2.6,
+        "change": -0.8
+      },
+      {
+        "entry_id": 3624633,
+        "manager": "Anoop Vaswani",
+        "team": "Beer Kings",
+        "gw": 14,
+        "value": 100.5,
+        "bank": 0.0,
+        "change": -0.2
+      },
+      {
+        "entry_id": 14828,
+        "manager": "Jonathan Lobo",
+        "team": "Jonathan's Team",
+        "gw": 14,
+        "value": 100.4,
+        "bank": 0.8,
+        "change": -0.7
+      },
+      {
+        "entry_id": 6526117,
+        "manager": "Jasvin Seera",
+        "team": "Seera Squad",
+        "gw": 14,
+        "value": 99.7,
+        "bank": 0.5,
+        "change": -0.3
+      },
+      {
+        "entry_id": 6924233,
+        "manager": "Sanjev Rama",
+        "team": "Jippy's",
+        "gw": 14,
+        "value": 99.2,
+        "bank": 0.8,
+        "change": -0.4
+      }
+    ]
   }
 }
