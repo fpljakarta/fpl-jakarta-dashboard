@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:03:32+00:00",
+  "generated_at": "2026-12-06T00:00:15+00:00",
   "current_gameweek": 14,
   "next_gameweek": 15,
   "next_deadline": "2026-12-12T13:30:00Z",
@@ -246,8 +246,8 @@
         "manager": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
         "entry_id": 5408140,
-        "total": 715,
-        "event_total": 33
+        "total": 714,
+        "event_total": 32
       }
     ],
     "main": [
@@ -779,8 +779,8 @@
         "manager": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
         "entry_id": 5408140,
-        "total": 715,
-        "event_total": 33
+        "total": 714,
+        "event_total": 32
       }
     ]
   },
@@ -1048,9 +1048,9 @@
       },
       {
         "gw": 14,
-        "manager": "Sanchit Suri",
-        "team": "WinterisHere!",
-        "points": 0
+        "manager": "Nikk Kadbet",
+        "team": "Anfield Legends",
+        "points": 77
       }
     ],
     "main": [
@@ -1134,9 +1134,9 @@
       },
       {
         "gw": 14,
-        "manager": "Sanchit Suri",
-        "team": "WinterisHere!",
-        "points": 0
+        "manager": "Nikk Kadbet",
+        "team": "Anfield Legends",
+        "points": 77
       }
     ]
   },
