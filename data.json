@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:29:49+00:00",
+  "generated_at": "2026-12-19T19:39:53+00:00",
   "current_gameweek": 16,
   "next_gameweek": 17,
   "next_deadline": "2026-12-26T11:00:00Z",
@@ -487,21 +487,21 @@
       },
       {
         "rank": 27,
+        "last_rank": 28,
+        "manager": "Joanda Febrian",
+        "team": "DBM FC",
+        "entry_id": 822879,
+        "total": 968,
+        "event_total": 60
+      },
+      {
+        "rank": 28,
         "last_rank": 27,
         "manager": "Win Win",
         "team": "Kalimasada FC",
         "entry_id": 3005141,
         "total": 967,
         "event_total": 52
-      },
-      {
-        "rank": 28,
-        "last_rank": 28,
-        "manager": "Joanda Febrian",
-        "team": "DBM FC",
-        "entry_id": 822879,
-        "total": 967,
-        "event_total": 59
       },
       {
         "rank": 29,
