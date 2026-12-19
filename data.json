@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:39:53+00:00",
+  "generated_at": "2026-12-19T21:45:12+00:00",
   "current_gameweek": 16,
   "next_gameweek": 17,
   "next_deadline": "2026-12-26T11:00:00Z",
@@ -1060,9 +1060,9 @@
       },
       {
         "gw": 16,
-        "manager": "Sanchit Suri",
-        "team": "WinterisHere!",
-        "points": 0
+        "manager": "Xerxis Desai",
+        "team": "Bay City Ballers",
+        "points": 71
       }
     ],
     "main": [
@@ -1158,9 +1158,9 @@
       },
       {
         "gw": 16,
-        "manager": "Sanchit Suri",
-        "team": "WinterisHere!",
-        "points": 0
+        "manager": "Rahul Nanwani",
+        "team": "Rahul Nanwani FC",
+        "points": 78
       }
     ]
   },
