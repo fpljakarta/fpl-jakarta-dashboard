@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:05:41+00:00",
+  "generated_at": "2026-12-19T19:29:49+00:00",
   "current_gameweek": 16,
   "next_gameweek": 17,
   "next_deadline": "2026-12-26T11:00:00Z",
@@ -156,8 +156,8 @@
         "manager": "Dayne De Melo",
         "team": "Gross Misconduct",
         "entry_id": 171383,
-        "total": 946,
-        "event_total": 59
+        "total": 944,
+        "event_total": 57
       },
       {
         "rank": 17,
@@ -237,8 +237,8 @@
         "manager": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
         "entry_id": 5408140,
-        "total": 854,
-        "event_total": 35
+        "total": 856,
+        "event_total": 37
       },
       {
         "rank": 26,
@@ -271,6 +271,15 @@
       },
       {
         "rank": 3,
+        "last_rank": 12,
+        "manager": "Nitin Nathani",
+        "team": "Untouchables",
+        "entry_id": 3721681,
+        "total": 1038,
+        "event_total": 76
+      },
+      {
+        "rank": 4,
         "last_rank": 3,
         "manager": "Draking Ngaditono",
         "team": "Enerzy",
@@ -279,22 +288,13 @@
         "event_total": 55
       },
       {
-        "rank": 3,
+        "rank": 4,
         "last_rank": 3,
         "manager": "Akshay Melwani",
         "team": "Test",
         "entry_id": 6889469,
         "total": 1036,
         "event_total": 55
-      },
-      {
-        "rank": 5,
-        "last_rank": 12,
-        "manager": "Nitin Nathani",
-        "team": "Untouchables",
-        "entry_id": 3721681,
-        "total": 1036,
-        "event_total": 74
       },
       {
         "rank": 6,
@@ -406,6 +406,15 @@
       },
       {
         "rank": 18,
+        "last_rank": 16,
+        "manager": "Neel Dadlani",
+        "team": "NDFC",
+        "entry_id": 1427203,
+        "total": 994,
+        "event_total": 51
+      },
+      {
+        "rank": 19,
         "last_rank": 18,
         "manager": "Nikk Kadbet",
         "team": "Anfield Legends",
@@ -414,22 +423,13 @@
         "event_total": 54
       },
       {
-        "rank": 19,
+        "rank": 20,
         "last_rank": 21,
         "manager": "Rishabh Mehta",
         "team": "PepMasterclass",
         "entry_id": 4111970,
         "total": 991,
         "event_total": 63
-      },
-      {
-        "rank": 20,
-        "last_rank": 16,
-        "manager": "Neel Dadlani",
-        "team": "NDFC",
-        "entry_id": 1427203,
-        "total": 989,
-        "event_total": 46
       },
       {
         "rank": 21,
@@ -451,21 +451,21 @@
       },
       {
         "rank": 23,
+        "last_rank": 19,
+        "manager": "Abhishek Keswani",
+        "team": "Usual Suspects",
+        "entry_id": 26047,
+        "total": 986,
+        "event_total": 48
+      },
+      {
+        "rank": 24,
         "last_rank": 21,
         "manager": "Hitesh Mahbubani",
         "team": "Goalbusters",
         "entry_id": 2934189,
         "total": 984,
         "event_total": 56
-      },
-      {
-        "rank": 24,
-        "last_rank": 19,
-        "manager": "Abhishek Keswani",
-        "team": "Usual Suspects",
-        "entry_id": 26047,
-        "total": 984,
-        "event_total": 46
       },
       {
         "rank": 25,
@@ -518,8 +518,8 @@
         "manager": "Jevesh Vatvani",
         "team": "YNWA",
         "entry_id": 6552691,
-        "total": 960,
-        "event_total": 53
+        "total": 962,
+        "event_total": 55
       },
       {
         "rank": 31,
@@ -572,8 +572,8 @@
         "manager": "Dayne De Melo",
         "team": "Gross Misconduct",
         "entry_id": 171383,
-        "total": 946,
-        "event_total": 59
+        "total": 944,
+        "event_total": 57
       },
       {
         "rank": 37,
@@ -581,8 +581,8 @@
         "manager": "Sagar Sadarangani",
         "team": "cole me palmer",
         "entry_id": 3435396,
-        "total": 939,
-        "event_total": 73
+        "total": 941,
+        "event_total": 75
       },
       {
         "rank": 38,
@@ -667,21 +667,21 @@
       },
       {
         "rank": 46,
+        "last_rank": 41,
+        "manager": "Ajay Yeleswaram",
+        "team": "Relegated",
+        "entry_id": 1257763,
+        "total": 908,
+        "event_total": 36
+      },
+      {
+        "rank": 46,
         "last_rank": 53,
         "manager": "Mohit Mirpuri",
         "team": "LION CITY BALLERS",
         "entry_id": 3080011,
         "total": 908,
         "event_total": 69
-      },
-      {
-        "rank": 48,
-        "last_rank": 41,
-        "manager": "Ajay Yeleswaram",
-        "team": "Relegated",
-        "entry_id": 1257763,
-        "total": 906,
-        "event_total": 34
       },
       {
         "rank": 49,
@@ -716,8 +716,8 @@
         "manager": "Jasvin Seera",
         "team": "Seera Squad",
         "entry_id": 6526117,
-        "total": 872,
-        "event_total": 32
+        "total": 871,
+        "event_total": 31
       },
       {
         "rank": 53,
@@ -725,8 +725,8 @@
         "manager": "Jeremy Oberoi",
         "team": "Next Season FC",
         "entry_id": 4127500,
-        "total": 861,
-        "event_total": 42
+        "total": 863,
+        "event_total": 44
       },
       {
         "rank": 54,
@@ -743,8 +743,8 @@
         "manager": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
         "entry_id": 5408140,
-        "total": 854,
-        "event_total": 35
+        "total": 856,
+        "event_total": 37
       },
       {
         "rank": 56,
@@ -766,21 +766,21 @@
       },
       {
         "rank": 58,
-        "last_rank": 59,
-        "manager": "Sanjev Rama",
-        "team": "Jippy's",
-        "entry_id": 6924233,
-        "total": 816,
-        "event_total": 48
-      },
-      {
-        "rank": 59,
         "last_rank": 57,
         "manager": "Anoop Vaswani",
         "team": "Beer Kings",
         "entry_id": 3624633,
         "total": 816,
         "event_total": 23
+      },
+      {
+        "rank": 59,
+        "last_rank": 59,
+        "manager": "Sanjev Rama",
+        "team": "Jippy's",
+        "entry_id": 6924233,
+        "total": 815,
+        "event_total": 47
       }
     ]
   },
