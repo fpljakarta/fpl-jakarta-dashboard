@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:08:22+00:00",
+  "generated_at": "2026-12-20T19:11:05+00:00",
   "current_gameweek": 16,
   "next_gameweek": 17,
   "next_deadline": "2026-12-26T11:00:00Z",
@@ -233,21 +233,21 @@
       },
       {
         "rank": 25,
+        "last_rank": 25,
+        "manager": "Gaurav Yadav",
+        "team": "Quantom of Tzolis",
+        "entry_id": 5408140,
+        "total": 878,
+        "event_total": 59
+      },
+      {
+        "rank": 26,
         "last_rank": 26,
         "manager": "joachim chia",
         "team": "brotatogyokeres",
         "entry_id": 4712875,
         "total": 877,
         "event_total": 88
-      },
-      {
-        "rank": 26,
-        "last_rank": 25,
-        "manager": "Gaurav Yadav",
-        "team": "Quantom of Tzolis",
-        "entry_id": 5408140,
-        "total": 876,
-        "event_total": 57
       }
     ],
     "main": [
@@ -748,6 +748,15 @@
       },
       {
         "rank": 56,
+        "last_rank": 54,
+        "manager": "Gaurav Yadav",
+        "team": "Quantom of Tzolis",
+        "entry_id": 5408140,
+        "total": 878,
+        "event_total": 59
+      },
+      {
+        "rank": 57,
         "last_rank": 58,
         "manager": "joachim chia",
         "team": "brotatogyokeres",
@@ -756,31 +765,22 @@
         "event_total": 88
       },
       {
-        "rank": 57,
-        "last_rank": 54,
-        "manager": "Gaurav Yadav",
-        "team": "Quantom of Tzolis",
-        "entry_id": 5408140,
-        "total": 876,
-        "event_total": 57
-      },
-      {
         "rank": 58,
-        "last_rank": 59,
-        "manager": "Sanjev Rama",
-        "team": "Jippy's",
-        "entry_id": 6924233,
-        "total": 832,
-        "event_total": 64
-      },
-      {
-        "rank": 59,
         "last_rank": 57,
         "manager": "Anoop Vaswani",
         "team": "Beer Kings",
         "entry_id": 3624633,
-        "total": 832,
-        "event_total": 39
+        "total": 834,
+        "event_total": 41
+      },
+      {
+        "rank": 59,
+        "last_rank": 59,
+        "manager": "Sanjev Rama",
+        "team": "Jippy's",
+        "entry_id": 6924233,
+        "total": 833,
+        "event_total": 65
       }
     ]
   },
