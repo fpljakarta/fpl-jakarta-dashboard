@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:14:12+00:00",
+  "generated_at": "2026-12-20T14:24:48+00:00",
   "current_gameweek": 16,
   "next_gameweek": 17,
   "next_deadline": "2026-12-26T11:00:00Z",
@@ -197,21 +197,21 @@
       },
       {
         "rank": 21,
+        "last_rank": 24,
+        "manager": "Mohit Mirpuri",
+        "team": "LION CITY BALLERS",
+        "entry_id": 3080011,
+        "total": 912,
+        "event_total": 73
+      },
+      {
+        "rank": 22,
         "last_rank": 21,
         "manager": "Jonathan Lobo",
         "team": "Jonathan's Team",
         "entry_id": 14828,
         "total": 911,
         "event_total": 39
-      },
-      {
-        "rank": 22,
-        "last_rank": 24,
-        "manager": "Mohit Mirpuri",
-        "team": "LION CITY BALLERS",
-        "entry_id": 3080011,
-        "total": 910,
-        "event_total": 71
       },
       {
         "rank": 23,
@@ -658,6 +658,15 @@
       },
       {
         "rank": 46,
+        "last_rank": 53,
+        "manager": "Mohit Mirpuri",
+        "team": "LION CITY BALLERS",
+        "entry_id": 3080011,
+        "total": 912,
+        "event_total": 73
+      },
+      {
+        "rank": 47,
         "last_rank": 42,
         "manager": "Jonathan Lobo",
         "team": "Jonathan's Team",
@@ -666,22 +675,13 @@
         "event_total": 39
       },
       {
-        "rank": 47,
+        "rank": 48,
         "last_rank": 41,
         "manager": "Ajay Yeleswaram",
         "team": "Relegated",
         "entry_id": 1257763,
         "total": 910,
         "event_total": 38
-      },
-      {
-        "rank": 47,
-        "last_rank": 53,
-        "manager": "Mohit Mirpuri",
-        "team": "LION CITY BALLERS",
-        "entry_id": 3080011,
-        "total": 910,
-        "event_total": 71
       },
       {
         "rank": 49,
@@ -770,8 +770,8 @@
         "manager": "Anoop Vaswani",
         "team": "Beer Kings",
         "entry_id": 3624633,
-        "total": 818,
-        "event_total": 25
+        "total": 819,
+        "event_total": 26
       },
       {
         "rank": 59,
