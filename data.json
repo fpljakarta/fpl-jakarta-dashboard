@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:41:40+00:00",
+  "generated_at": "2026-12-20T22:52:40+00:00",
   "current_gameweek": 16,
   "next_gameweek": 17,
   "next_deadline": "2026-12-26T11:00:00Z",
@@ -48,8 +48,8 @@
         "manager": "S M",
         "team": "I Know Nothing",
         "entry_id": 2202,
-        "total": 1052,
-        "event_total": 85
+        "total": 1051,
+        "event_total": 84
       },
       {
         "rank": 5,
@@ -57,8 +57,8 @@
         "manager": "Neeraj Narwani",
         "team": "Gampang Bro",
         "entry_id": 863474,
-        "total": 1047,
-        "event_total": 95
+        "total": 1046,
+        "event_total": 94
       },
       {
         "rank": 6,
@@ -93,8 +93,8 @@
         "manager": "Charles Lesmana",
         "team": "Les Intouchables",
         "entry_id": 338097,
-        "total": 1020,
-        "event_total": 91
+        "total": 1019,
+        "event_total": 90
       },
       {
         "rank": 10,
@@ -111,8 +111,8 @@
         "manager": "Sherwin Lee",
         "team": "soteriapsalms",
         "entry_id": 693910,
-        "total": 998,
-        "event_total": 100
+        "total": 997,
+        "event_total": 99
       },
       {
         "rank": 12,
@@ -156,8 +156,8 @@
         "manager": "Edward Angkasa",
         "team": "Juvenalis",
         "entry_id": 371869,
-        "total": 979,
-        "event_total": 83
+        "total": 978,
+        "event_total": 82
       },
       {
         "rank": 17,
@@ -188,21 +188,21 @@
       },
       {
         "rank": 20,
-        "last_rank": 20,
-        "manager": "Deepu Narwani",
-        "team": "FC BOSS THA",
-        "entry_id": 1657008,
-        "total": 959,
-        "event_total": 86
-      },
-      {
-        "rank": 21,
         "last_rank": 23,
         "manager": "Sagar Paleja",
         "team": "Jai Shree Krishna",
         "entry_id": 479311,
         "total": 958,
         "event_total": 88
+      },
+      {
+        "rank": 20,
+        "last_rank": 20,
+        "manager": "Deepu Narwani",
+        "team": "FC BOSS THA",
+        "entry_id": 1657008,
+        "total": 958,
+        "event_total": 85
       },
       {
         "rank": 22,
@@ -228,8 +228,8 @@
         "manager": "Lavesh Punjabi",
         "team": "Punjabi United",
         "entry_id": 20654,
-        "total": 933,
-        "event_total": 61
+        "total": 932,
+        "event_total": 60
       },
       {
         "rank": 25,
@@ -266,8 +266,8 @@
         "manager": "Rahul Nanwani",
         "team": "Rahul Nanwani FC",
         "entry_id": 3986012,
-        "total": 1074,
-        "event_total": 105
+        "total": 1073,
+        "event_total": 104
       },
       {
         "rank": 3,
@@ -275,8 +275,8 @@
         "manager": "Draking Ngaditono",
         "team": "Enerzy",
         "entry_id": 2552235,
-        "total": 1069,
-        "event_total": 88
+        "total": 1068,
+        "event_total": 87
       },
       {
         "rank": 3,
@@ -284,8 +284,8 @@
         "manager": "Akshay Melwani",
         "team": "Test",
         "entry_id": 6889469,
-        "total": 1069,
-        "event_total": 88
+        "total": 1068,
+        "event_total": 87
       },
       {
         "rank": 5,
@@ -302,8 +302,8 @@
         "manager": "Nitin Nathani",
         "team": "Untouchables",
         "entry_id": 3721681,
-        "total": 1065,
-        "event_total": 103
+        "total": 1064,
+        "event_total": 102
       },
       {
         "rank": 7,
@@ -311,8 +311,8 @@
         "manager": "Bharat Lakhwani",
         "team": "Bpl",
         "entry_id": 5717595,
-        "total": 1065,
-        "event_total": 82
+        "total": 1064,
+        "event_total": 81
       },
       {
         "rank": 8,
@@ -338,8 +338,8 @@
         "manager": "Siddarth Kaul",
         "team": "sidskids",
         "entry_id": 11184,
-        "total": 1054,
-        "event_total": 91
+        "total": 1053,
+        "event_total": 90
       },
       {
         "rank": 11,
@@ -347,8 +347,8 @@
         "manager": "S M",
         "team": "I Know Nothing",
         "entry_id": 2202,
-        "total": 1052,
-        "event_total": 85
+        "total": 1051,
+        "event_total": 84
       },
       {
         "rank": 12,
@@ -356,8 +356,8 @@
         "manager": "Neeraj Narwani",
         "team": "Gampang Bro",
         "entry_id": 863474,
-        "total": 1047,
-        "event_total": 95
+        "total": 1046,
+        "event_total": 94
       },
       {
         "rank": 13,
@@ -428,26 +428,26 @@
         "manager": "Charles Lesmana",
         "team": "Les Intouchables",
         "entry_id": 338097,
-        "total": 1020,
-        "event_total": 91
+        "total": 1019,
+        "event_total": 90
       },
       {
         "rank": 21,
-        "last_rank": 23,
-        "manager": "Indar Dhaliwal",
-        "team": "Daylight Brobbery",
-        "entry_id": 754628,
-        "total": 1019,
-        "event_total": 95
-      },
-      {
-        "rank": 22,
         "last_rank": 16,
         "manager": "Neel Dadlani",
         "team": "NDFC",
         "entry_id": 1427203,
         "total": 1018,
         "event_total": 75
+      },
+      {
+        "rank": 22,
+        "last_rank": 23,
+        "manager": "Indar Dhaliwal",
+        "team": "Daylight Brobbery",
+        "entry_id": 754628,
+        "total": 1018,
+        "event_total": 94
       },
       {
         "rank": 23,
@@ -473,8 +473,8 @@
         "manager": "Abhishek Keswani",
         "team": "Usual Suspects",
         "entry_id": 26047,
-        "total": 1005,
-        "event_total": 67
+        "total": 1004,
+        "event_total": 66
       },
       {
         "rank": 26,
@@ -482,8 +482,8 @@
         "manager": "Sherwin Lee",
         "team": "soteriapsalms",
         "entry_id": 693910,
-        "total": 998,
-        "event_total": 100
+        "total": 997,
+        "event_total": 99
       },
       {
         "rank": 27,
@@ -505,15 +505,6 @@
       },
       {
         "rank": 29,
-        "last_rank": 27,
-        "manager": "Win Win",
-        "team": "Kalimasada FC",
-        "entry_id": 3005141,
-        "total": 994,
-        "event_total": 79
-      },
-      {
-        "rank": 30,
         "last_rank": 32,
         "manager": "Amrit Lakhiani",
         "team": "Pomfriterole FC",
@@ -522,13 +513,22 @@
         "event_total": 93
       },
       {
+        "rank": 30,
+        "last_rank": 27,
+        "manager": "Win Win",
+        "team": "Kalimasada FC",
+        "entry_id": 3005141,
+        "total": 993,
+        "event_total": 78
+      },
+      {
         "rank": 31,
         "last_rank": 30,
         "manager": "Jevesh Vatvani",
         "team": "YNWA",
         "entry_id": 6552691,
-        "total": 989,
-        "event_total": 82
+        "total": 988,
+        "event_total": 81
       },
       {
         "rank": 32,
@@ -563,8 +563,8 @@
         "manager": "Edward Angkasa",
         "team": "Juvenalis",
         "entry_id": 371869,
-        "total": 979,
-        "event_total": 83
+        "total": 978,
+        "event_total": 82
       },
       {
         "rank": 36,
@@ -613,21 +613,21 @@
       },
       {
         "rank": 41,
-        "last_rank": 40,
-        "manager": "Deepu Narwani",
-        "team": "FC BOSS THA",
-        "entry_id": 1657008,
-        "total": 959,
-        "event_total": 86
-      },
-      {
-        "rank": 42,
         "last_rank": 44,
         "manager": "Sagar Paleja",
         "team": "Jai Shree Krishna",
         "entry_id": 479311,
         "total": 958,
         "event_total": 88
+      },
+      {
+        "rank": 41,
+        "last_rank": 40,
+        "manager": "Deepu Narwani",
+        "team": "FC BOSS THA",
+        "entry_id": 1657008,
+        "total": 958,
+        "event_total": 85
       },
       {
         "rank": 43,
@@ -698,8 +698,8 @@
         "manager": "Lavesh Punjabi",
         "team": "Punjabi United",
         "entry_id": 20654,
-        "total": 933,
-        "event_total": 61
+        "total": 932,
+        "event_total": 60
       },
       {
         "rank": 51,
@@ -716,8 +716,8 @@
         "manager": "Snehanshu Gupta",
         "team": "Snaydoooo",
         "entry_id": 6175948,
-        "total": 903,
-        "event_total": 87
+        "total": 902,
+        "event_total": 86
       },
       {
         "rank": 53,
