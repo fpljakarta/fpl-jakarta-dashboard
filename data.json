@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:37:58+00:00",
+  "generated_at": "2026-12-21T23:49:42+00:00",
   "current_gameweek": 16,
   "next_gameweek": 17,
   "next_deadline": "2026-12-26T11:00:00Z",
@@ -111,8 +111,8 @@
         "manager": "Amrit Lakhiani",
         "team": "Pomfriterole FC",
         "entry_id": 3391935,
-        "total": 1001,
-        "event_total": 100
+        "total": 1003,
+        "event_total": 102
       },
       {
         "rank": 12,
@@ -210,8 +210,8 @@
         "manager": "Jonathan Lobo",
         "team": "Jonathan's Team",
         "entry_id": 14828,
-        "total": 956,
-        "event_total": 84
+        "total": 958,
+        "event_total": 86
       },
       {
         "rank": 23,
@@ -482,8 +482,8 @@
         "manager": "Amrit Lakhiani",
         "team": "Pomfriterole FC",
         "entry_id": 3391935,
-        "total": 1001,
-        "event_total": 100
+        "total": 1003,
+        "event_total": 102
       },
       {
         "rank": 27,
@@ -640,21 +640,21 @@
       },
       {
         "rank": 44,
+        "last_rank": 42,
+        "manager": "Jonathan Lobo",
+        "team": "Jonathan's Team",
+        "entry_id": 14828,
+        "total": 958,
+        "event_total": 86
+      },
+      {
+        "rank": 45,
         "last_rank": 49,
         "manager": "Ashwin Mulani",
         "team": "Balon D'orgu",
         "entry_id": 4294662,
         "total": 956,
         "event_total": 97
-      },
-      {
-        "rank": 45,
-        "last_rank": 42,
-        "manager": "Jonathan Lobo",
-        "team": "Jonathan's Team",
-        "entry_id": 14828,
-        "total": 956,
-        "event_total": 84
       },
       {
         "rank": 46,
@@ -779,8 +779,8 @@
         "manager": "Sanjev Rama",
         "team": "Jippy's",
         "entry_id": 6924233,
-        "total": 835,
-        "event_total": 67
+        "total": 836,
+        "event_total": 68
       }
     ]
   },
@@ -1062,7 +1062,7 @@
         "gw": 16,
         "manager": "Mohit Mirpuri",
         "team": "LION CITY BALLERS",
-        "points": 101
+        "points": 103
       }
     ],
     "main": [
@@ -1158,9 +1158,9 @@
       },
       {
         "gw": 16,
-        "manager": "Rahul Nanwani",
-        "team": "Rahul Nanwani FC",
-        "points": 105
+        "manager": "Rayan Hamza",
+        "team": "Zarks",
+        "points": 114
       }
     ]
   },
