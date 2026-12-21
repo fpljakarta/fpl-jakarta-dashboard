@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:28:03+00:00",
+  "generated_at": "2026-12-21T21:03:02+00:00",
   "current_gameweek": 16,
   "next_gameweek": 17,
   "next_deadline": "2026-12-26T11:00:00Z",
@@ -129,8 +129,8 @@
         "manager": "Amrit Lakhiani",
         "team": "Pomfriterole FC",
         "entry_id": 3391935,
-        "total": 996,
-        "event_total": 95
+        "total": 995,
+        "event_total": 94
       },
       {
         "rank": 14,
@@ -210,8 +210,8 @@
         "manager": "Jonathan Lobo",
         "team": "Jonathan's Team",
         "entry_id": 14828,
-        "total": 951,
-        "event_total": 79
+        "total": 950,
+        "event_total": 78
       },
       {
         "rank": 23,
@@ -392,8 +392,8 @@
         "manager": "Rayan Hamza",
         "team": "Zarks",
         "entry_id": 2805634,
-        "total": 1029,
-        "event_total": 109
+        "total": 1032,
+        "event_total": 112
       },
       {
         "rank": 17,
@@ -496,21 +496,21 @@
       },
       {
         "rank": 28,
-        "last_rank": 32,
-        "manager": "Amrit Lakhiani",
-        "team": "Pomfriterole FC",
-        "entry_id": 3391935,
-        "total": 996,
-        "event_total": 95
-      },
-      {
-        "rank": 29,
         "last_rank": 28,
         "manager": "Joanda Febrian",
         "team": "DBM FC",
         "entry_id": 822879,
         "total": 996,
         "event_total": 88
+      },
+      {
+        "rank": 29,
+        "last_rank": 32,
+        "manager": "Amrit Lakhiani",
+        "team": "Pomfriterole FC",
+        "entry_id": 3391935,
+        "total": 995,
+        "event_total": 94
       },
       {
         "rank": 30,
@@ -653,11 +653,11 @@
         "manager": "Jonathan Lobo",
         "team": "Jonathan's Team",
         "entry_id": 14828,
-        "total": 951,
-        "event_total": 79
+        "total": 950,
+        "event_total": 78
       },
       {
-        "rank": 46,
+        "rank": 45,
         "last_rank": 47,
         "manager": "Hitesh Singh",
         "team": "Not Too Xabi",
@@ -779,8 +779,8 @@
         "manager": "Sanjev Rama",
         "team": "Jippy's",
         "entry_id": 6924233,
-        "total": 835,
-        "event_total": 67
+        "total": 833,
+        "event_total": 65
       }
     ]
   },
