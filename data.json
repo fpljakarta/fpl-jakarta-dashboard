@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:24:17+00:00",
+  "generated_at": "2026-12-26T19:56:53+00:00",
   "current_gameweek": 17,
   "next_gameweek": 18,
   "next_deadline": "2026-12-29T18:00:00Z",
@@ -44,21 +44,21 @@
       },
       {
         "rank": 4,
+        "last_rank": 4,
+        "manager": "S M",
+        "team": "I Know Nothing",
+        "entry_id": 2202,
+        "total": 1081,
+        "event_total": 29
+      },
+      {
+        "rank": 4,
         "last_rank": 5,
         "manager": "Neeraj Narwani",
         "team": "Gampang Bro",
         "entry_id": 863474,
         "total": 1081,
         "event_total": 35
-      },
-      {
-        "rank": 5,
-        "last_rank": 4,
-        "manager": "S M",
-        "team": "I Know Nothing",
-        "entry_id": 2202,
-        "total": 1078,
-        "event_total": 26
       },
       {
         "rank": 6,
@@ -138,8 +138,8 @@
         "manager": "Vishal Lakhiani",
         "team": "Vish Fish",
         "entry_id": 1440618,
-        "total": 1018,
-        "event_total": 28
+        "total": 1021,
+        "event_total": 31
       },
       {
         "rank": 15,
@@ -284,8 +284,8 @@
         "manager": "Draking Ngaditono",
         "team": "Enerzy",
         "entry_id": 2552235,
-        "total": 1102,
-        "event_total": 33
+        "total": 1105,
+        "event_total": 36
       },
       {
         "rank": 4,
@@ -293,8 +293,8 @@
         "manager": "Akshay Melwani",
         "team": "Test",
         "entry_id": 6889469,
-        "total": 1102,
-        "event_total": 33
+        "total": 1105,
+        "event_total": 36
       },
       {
         "rank": 6,
@@ -320,8 +320,8 @@
         "manager": "Paras Lalwani",
         "team": "FC Pain Chaud",
         "entry_id": 679630,
-        "total": 1090,
-        "event_total": 31
+        "total": 1093,
+        "event_total": 34
       },
       {
         "rank": 9,
@@ -338,8 +338,17 @@
         "manager": "Siddarth Kaul",
         "team": "sidskids",
         "entry_id": 11184,
-        "total": 1084,
-        "event_total": 31
+        "total": 1087,
+        "event_total": 34
+      },
+      {
+        "rank": 11,
+        "last_rank": 11,
+        "manager": "S M",
+        "team": "I Know Nothing",
+        "entry_id": 2202,
+        "total": 1081,
+        "event_total": 29
       },
       {
         "rank": 11,
@@ -349,15 +358,6 @@
         "entry_id": 863474,
         "total": 1081,
         "event_total": 35
-      },
-      {
-        "rank": 12,
-        "last_rank": 11,
-        "manager": "S M",
-        "team": "I Know Nothing",
-        "entry_id": 2202,
-        "total": 1078,
-        "event_total": 26
       },
       {
         "rank": 13,
@@ -514,21 +514,21 @@
       },
       {
         "rank": 30,
+        "last_rank": 31,
+        "manager": "Vishal Lakhiani",
+        "team": "Vish Fish",
+        "entry_id": 1440618,
+        "total": 1021,
+        "event_total": 31
+      },
+      {
+        "rank": 31,
         "last_rank": 32,
         "manager": "Jevesh Vatvani",
         "team": "YNWA",
         "entry_id": 6552691,
         "total": 1019,
         "event_total": 29
-      },
-      {
-        "rank": 31,
-        "last_rank": 31,
-        "manager": "Vishal Lakhiani",
-        "team": "Vish Fish",
-        "entry_id": 1440618,
-        "total": 1018,
-        "event_total": 28
       },
       {
         "rank": 32,
@@ -734,8 +734,8 @@
         "manager": "Jeremy Oberoi",
         "team": "Next Season FC",
         "entry_id": 4127500,
-        "total": 922,
-        "event_total": 29
+        "total": 925,
+        "event_total": 32
       },
       {
         "rank": 55,
