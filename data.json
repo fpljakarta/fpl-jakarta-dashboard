@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:45:10+00:00",
+  "generated_at": "2026-12-26T18:19:38+00:00",
   "current_gameweek": 17,
   "next_gameweek": 18,
   "next_deadline": "2026-12-29T18:00:00Z",
@@ -57,8 +57,8 @@
         "manager": "S M",
         "team": "I Know Nothing",
         "entry_id": 2202,
-        "total": 1072,
-        "event_total": 20
+        "total": 1077,
+        "event_total": 25
       },
       {
         "rank": 6,
@@ -138,8 +138,8 @@
         "manager": "Vishal Lakhiani",
         "team": "Vish Fish",
         "entry_id": 1440618,
-        "total": 1011,
-        "event_total": 21
+        "total": 1016,
+        "event_total": 26
       },
       {
         "rank": 15,
@@ -293,8 +293,8 @@
         "manager": "Draking Ngaditono",
         "team": "Enerzy",
         "entry_id": 2552235,
-        "total": 1094,
-        "event_total": 25
+        "total": 1099,
+        "event_total": 30
       },
       {
         "rank": 5,
@@ -302,8 +302,8 @@
         "manager": "Akshay Melwani",
         "team": "Test",
         "entry_id": 6889469,
-        "total": 1094,
-        "event_total": 25
+        "total": 1099,
+        "event_total": 30
       },
       {
         "rank": 7,
@@ -316,6 +316,15 @@
       },
       {
         "rank": 8,
+        "last_rank": 9,
+        "manager": "Paras Lalwani",
+        "team": "FC Pain Chaud",
+        "entry_id": 679630,
+        "total": 1088,
+        "event_total": 29
+      },
+      {
+        "rank": 9,
         "last_rank": 7,
         "manager": "Nitin Nathani",
         "team": "Untouchables",
@@ -324,16 +333,16 @@
         "event_total": 21
       },
       {
-        "rank": 9,
-        "last_rank": 9,
-        "manager": "Paras Lalwani",
-        "team": "FC Pain Chaud",
-        "entry_id": 679630,
-        "total": 1083,
-        "event_total": 24
+        "rank": 10,
+        "last_rank": 10,
+        "manager": "Siddarth Kaul",
+        "team": "sidskids",
+        "entry_id": 11184,
+        "total": 1082,
+        "event_total": 29
       },
       {
-        "rank": 10,
+        "rank": 11,
         "last_rank": 13,
         "manager": "Neeraj Narwani",
         "team": "Gampang Bro",
@@ -342,31 +351,22 @@
         "event_total": 33
       },
       {
-        "rank": 11,
-        "last_rank": 10,
-        "manager": "Siddarth Kaul",
-        "team": "sidskids",
-        "entry_id": 11184,
+        "rank": 12,
+        "last_rank": 11,
+        "manager": "S M",
+        "team": "I Know Nothing",
+        "entry_id": 2202,
         "total": 1077,
-        "event_total": 24
+        "event_total": 25
       },
       {
-        "rank": 12,
+        "rank": 13,
         "last_rank": 12,
         "manager": "Chiraag Keswani",
         "team": "Ckeswani's XI",
         "entry_id": 248046,
         "total": 1074,
         "event_total": 27
-      },
-      {
-        "rank": 13,
-        "last_rank": 11,
-        "manager": "S M",
-        "team": "I Know Nothing",
-        "entry_id": 2202,
-        "total": 1072,
-        "event_total": 20
       },
       {
         "rank": 14,
@@ -523,6 +523,15 @@
       },
       {
         "rank": 31,
+        "last_rank": 31,
+        "manager": "Vishal Lakhiani",
+        "team": "Vish Fish",
+        "entry_id": 1440618,
+        "total": 1016,
+        "event_total": 26
+      },
+      {
+        "rank": 32,
         "last_rank": 30,
         "manager": "Joanda Febrian",
         "team": "DBM FC",
@@ -531,22 +540,13 @@
         "event_total": 19
       },
       {
-        "rank": 32,
+        "rank": 33,
         "last_rank": 33,
         "manager": "Rohan Kalwani",
         "team": "-4 Builds Carrickter",
         "entry_id": 3822923,
         "total": 1012,
         "event_total": 28
-      },
-      {
-        "rank": 33,
-        "last_rank": 31,
-        "manager": "Vishal Lakhiani",
-        "team": "Vish Fish",
-        "entry_id": 1440618,
-        "total": 1011,
-        "event_total": 21
       },
       {
         "rank": 34,
@@ -743,8 +743,8 @@
         "manager": "Jeremy Oberoi",
         "team": "Next Season FC",
         "entry_id": 4127500,
-        "total": 913,
-        "event_total": 20
+        "total": 918,
+        "event_total": 25
       },
       {
         "rank": 56,
