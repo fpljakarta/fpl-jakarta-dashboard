@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:03:16+00:00",
+  "generated_at": "2026-12-26T16:09:42+00:00",
   "current_gameweek": 17,
   "next_gameweek": 18,
   "next_deadline": "2026-12-29T18:00:00Z",
@@ -30,8 +30,8 @@
         "manager": "Gautam Vassanmal",
         "team": "GV9",
         "entry_id": 24602,
-        "total": 1079,
-        "event_total": 8
+        "total": 1078,
+        "event_total": 7
       },
       {
         "rank": 3,
@@ -84,8 +84,8 @@
         "manager": "Nikk Kadbet",
         "team": "Anfield Legends",
         "entry_id": 9279,
-        "total": 1036,
-        "event_total": 9
+        "total": 1035,
+        "event_total": 8
       },
       {
         "rank": 9,
@@ -111,8 +111,8 @@
         "manager": "Amrit Lakhiani",
         "team": "Pomfriterole FC",
         "entry_id": 3391935,
-        "total": 1020,
-        "event_total": 16
+        "total": 1019,
+        "event_total": 15
       },
       {
         "rank": 12,
@@ -120,8 +120,8 @@
         "manager": "Prashan Harjani",
         "team": "Pineapple Delight",
         "entry_id": 6104023,
-        "total": 1016,
-        "event_total": 7
+        "total": 1015,
+        "event_total": 6
       },
       {
         "rank": 13,
@@ -161,15 +161,6 @@
       },
       {
         "rank": 17,
-        "last_rank": 18,
-        "manager": "Prakash Mahtani",
-        "team": "400K Redemption Arc",
-        "entry_id": 1004009,
-        "total": 981,
-        "event_total": 9
-      },
-      {
-        "rank": 17,
         "last_rank": 17,
         "manager": "Sanjay Morani",
         "team": "Xisco Inferno FC",
@@ -178,13 +169,22 @@
         "event_total": 8
       },
       {
-        "rank": 19,
+        "rank": 18,
         "last_rank": 15,
         "manager": "Juzer Saify",
         "team": "JS FC",
         "entry_id": 503301,
         "total": 981,
         "event_total": 5
+      },
+      {
+        "rank": 19,
+        "last_rank": 18,
+        "manager": "Prakash Mahtani",
+        "team": "400K Redemption Arc",
+        "entry_id": 1004009,
+        "total": 980,
+        "event_total": 8
       },
       {
         "rank": 20,
@@ -275,8 +275,8 @@
         "manager": "Gautam Vassanmal",
         "team": "GV9",
         "entry_id": 24602,
-        "total": 1079,
-        "event_total": 8
+        "total": 1078,
+        "event_total": 7
       },
       {
         "rank": 4,
@@ -410,8 +410,8 @@
         "manager": "Nikk Kadbet",
         "team": "Anfield Legends",
         "entry_id": 9279,
-        "total": 1036,
-        "event_total": 9
+        "total": 1035,
+        "event_total": 8
       },
       {
         "rank": 19,
@@ -473,8 +473,8 @@
         "manager": "Amrit Lakhiani",
         "team": "Pomfriterole FC",
         "entry_id": 3391935,
-        "total": 1020,
-        "event_total": 16
+        "total": 1019,
+        "event_total": 15
       },
       {
         "rank": 26,
@@ -482,8 +482,8 @@
         "manager": "Prashan Harjani",
         "team": "Pineapple Delight",
         "entry_id": 6104023,
-        "total": 1016,
-        "event_total": 7
+        "total": 1015,
+        "event_total": 6
       },
       {
         "rank": 27,
@@ -500,8 +500,8 @@
         "manager": "Win Win",
         "team": "Kalimasada FC",
         "entry_id": 3005141,
-        "total": 1009,
-        "event_total": 11
+        "total": 1008,
+        "event_total": 10
       },
       {
         "rank": 29,
@@ -527,8 +527,8 @@
         "manager": "Jevesh Vatvani",
         "team": "YNWA",
         "entry_id": 6552691,
-        "total": 998,
-        "event_total": 8
+        "total": 997,
+        "event_total": 7
       },
       {
         "rank": 32,
@@ -568,15 +568,6 @@
       },
       {
         "rank": 36,
-        "last_rank": 38,
-        "manager": "Prakash Mahtani",
-        "team": "400K Redemption Arc",
-        "entry_id": 1004009,
-        "total": 981,
-        "event_total": 9
-      },
-      {
-        "rank": 36,
         "last_rank": 37,
         "manager": "Sanjay Morani",
         "team": "Xisco Inferno FC",
@@ -585,13 +576,22 @@
         "event_total": 8
       },
       {
-        "rank": 38,
+        "rank": 37,
         "last_rank": 34,
         "manager": "Juzer Saify",
         "team": "JS FC",
         "entry_id": 503301,
         "total": 981,
         "event_total": 5
+      },
+      {
+        "rank": 38,
+        "last_rank": 38,
+        "manager": "Prakash Mahtani",
+        "team": "400K Redemption Arc",
+        "entry_id": 1004009,
+        "total": 980,
+        "event_total": 8
       },
       {
         "rank": 39,
@@ -698,8 +698,8 @@
         "manager": "Michael Kenneth",
         "team": "Pool4life",
         "entry_id": 8019077,
-        "total": 941,
-        "event_total": 8
+        "total": 940,
+        "event_total": 7
       },
       {
         "rank": 51,
@@ -725,8 +725,8 @@
         "manager": "Jasvin Seera",
         "team": "Seera Squad",
         "entry_id": 6526117,
-        "total": 927,
-        "event_total": 19
+        "total": 926,
+        "event_total": 18
       },
       {
         "rank": 54,
@@ -779,8 +779,8 @@
         "manager": "Sanjev Rama",
         "team": "Jippy's",
         "entry_id": 6924233,
-        "total": 845,
-        "event_total": 8
+        "total": 844,
+        "event_total": 7
       }
     ]
   },
