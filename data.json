@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:39:35+00:00",
+  "generated_at": "2026-12-27T00:29:24+00:00",
   "current_gameweek": 17,
   "next_gameweek": 18,
   "next_deadline": "2026-12-29T18:00:00Z",
@@ -21,8 +21,8 @@
         "manager": "Sanchit Suri",
         "team": "WinterisHere!",
         "entry_id": 72045,
-        "total": 1179,
-        "event_total": 51
+        "total": 1180,
+        "event_total": 52
       },
       {
         "rank": 2,
@@ -30,8 +30,8 @@
         "manager": "Prashant Chainani",
         "team": "HighOnHouse",
         "entry_id": 2849972,
-        "total": 1132,
-        "event_total": 73
+        "total": 1133,
+        "event_total": 74
       },
       {
         "rank": 3,
@@ -93,8 +93,8 @@
         "manager": "Karan Khosla",
         "team": "Jinja's Safari",
         "entry_id": 2123666,
-        "total": 1068,
-        "event_total": 56
+        "total": 1069,
+        "event_total": 57
       },
       {
         "rank": 10,
@@ -201,8 +201,8 @@
         "manager": "Dayne De Melo",
         "team": "Gross Misconduct",
         "entry_id": 171383,
-        "total": 1002,
-        "event_total": 39
+        "total": 1003,
+        "event_total": 40
       },
       {
         "rank": 22,
@@ -210,8 +210,8 @@
         "manager": "Mohit Mirpuri",
         "team": "LION CITY BALLERS",
         "entry_id": 3080011,
-        "total": 983,
-        "event_total": 35
+        "total": 984,
+        "event_total": 36
       },
       {
         "rank": 23,
@@ -257,8 +257,8 @@
         "manager": "Sanchit Suri",
         "team": "WinterisHere!",
         "entry_id": 72045,
-        "total": 1179,
-        "event_total": 51
+        "total": 1180,
+        "event_total": 52
       },
       {
         "rank": 2,
@@ -266,8 +266,8 @@
         "manager": "Prashant Chainani",
         "team": "HighOnHouse",
         "entry_id": 2849972,
-        "total": 1132,
-        "event_total": 73
+        "total": 1133,
+        "event_total": 74
       },
       {
         "rank": 3,
@@ -302,8 +302,8 @@
         "manager": "Bharat Lakhwani",
         "team": "Bpl",
         "entry_id": 5717595,
-        "total": 1122,
-        "event_total": 55
+        "total": 1123,
+        "event_total": 56
       },
       {
         "rank": 7,
@@ -365,8 +365,8 @@
         "manager": "Rishabh Mehta",
         "team": "PepMasterclass",
         "entry_id": 4111970,
-        "total": 1096,
-        "event_total": 69
+        "total": 1097,
+        "event_total": 70
       },
       {
         "rank": 14,
@@ -428,8 +428,8 @@
         "manager": "Karan Khosla",
         "team": "Jinja's Safari",
         "entry_id": 2123666,
-        "total": 1068,
-        "event_total": 56
+        "total": 1069,
+        "event_total": 57
       },
       {
         "rank": 21,
@@ -491,8 +491,8 @@
         "manager": "Win Win",
         "team": "Kalimasada FC",
         "entry_id": 3005141,
-        "total": 1055,
-        "event_total": 57
+        "total": 1056,
+        "event_total": 58
       },
       {
         "rank": 28,
@@ -644,8 +644,8 @@
         "manager": "Dayne De Melo",
         "team": "Gross Misconduct",
         "entry_id": 171383,
-        "total": 1002,
-        "event_total": 39
+        "total": 1003,
+        "event_total": 40
       },
       {
         "rank": 45,
@@ -653,8 +653,8 @@
         "manager": "Hitesh Singh",
         "team": "Not Too Xabi",
         "entry_id": 3323643,
-        "total": 999,
-        "event_total": 48
+        "total": 1000,
+        "event_total": 49
       },
       {
         "rank": 46,
@@ -671,8 +671,8 @@
         "manager": "Mohit Mirpuri",
         "team": "LION CITY BALLERS",
         "entry_id": 3080011,
-        "total": 983,
-        "event_total": 35
+        "total": 984,
+        "event_total": 36
       },
       {
         "rank": 48,
@@ -734,8 +734,8 @@
         "manager": "Jeremy Oberoi",
         "team": "Next Season FC",
         "entry_id": 4127500,
-        "total": 937,
-        "event_total": 44
+        "total": 938,
+        "event_total": 45
       },
       {
         "rank": 55,
@@ -1066,9 +1066,9 @@
       },
       {
         "gw": 17,
-        "manager": "Sanchit Suri",
-        "team": "WinterisHere!",
-        "points": 0
+        "manager": "Prashant Chainani",
+        "team": "HighOnHouse",
+        "points": 73
       }
     ],
     "main": [
@@ -1170,9 +1170,9 @@
       },
       {
         "gw": 17,
-        "manager": "Sanchit Suri",
-        "team": "WinterisHere!",
-        "points": 0
+        "manager": "Prashant Chainani",
+        "team": "HighOnHouse",
+        "points": 73
       }
     ]
   },
