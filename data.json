@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:43:53+00:00",
+  "generated_at": "2026-12-27T17:18:35+00:00",
   "current_gameweek": 17,
   "next_gameweek": 18,
   "next_deadline": "2026-12-29T18:00:00Z",
@@ -39,8 +39,8 @@
         "manager": "Gautam Vassanmal",
         "team": "GV9",
         "entry_id": 24602,
-        "total": 1125,
-        "event_total": 54
+        "total": 1129,
+        "event_total": 58
       },
       {
         "rank": 4,
@@ -102,8 +102,8 @@
         "manager": "Karan Khosla",
         "team": "Jinja's Safari",
         "entry_id": 2123666,
-        "total": 1087,
-        "event_total": 75
+        "total": 1089,
+        "event_total": 77
       },
       {
         "rank": 11,
@@ -183,8 +183,8 @@
         "manager": "Dayne De Melo",
         "team": "Gross Misconduct",
         "entry_id": 171383,
-        "total": 1028,
-        "event_total": 65
+        "total": 1032,
+        "event_total": 69
       },
       {
         "rank": 20,
@@ -192,8 +192,8 @@
         "manager": "Jonathan Lobo",
         "team": "Jonathan's Team",
         "entry_id": 14828,
-        "total": 1012,
-        "event_total": 50
+        "total": 1016,
+        "event_total": 54
       },
       {
         "rank": 21,
@@ -219,8 +219,8 @@
         "manager": "Deepu Narwani",
         "team": "FC BOSS THA",
         "entry_id": 1657008,
-        "total": 988,
-        "event_total": 28
+        "total": 992,
+        "event_total": 32
       },
       {
         "rank": 24,
@@ -228,8 +228,8 @@
         "manager": "Mohit Mirpuri",
         "team": "LION CITY BALLERS",
         "entry_id": 3080011,
-        "total": 987,
-        "event_total": 39
+        "total": 991,
+        "event_total": 43
       },
       {
         "rank": 25,
@@ -320,8 +320,8 @@
         "manager": "Gautam Vassanmal",
         "team": "GV9",
         "entry_id": 24602,
-        "total": 1125,
-        "event_total": 54
+        "total": 1129,
+        "event_total": 58
       },
       {
         "rank": 9,
@@ -379,21 +379,21 @@
       },
       {
         "rank": 15,
+        "last_rank": 12,
+        "manager": "Chiraag Keswani",
+        "team": "Ckeswani's XI",
+        "entry_id": 248046,
+        "total": 1098,
+        "event_total": 51
+      },
+      {
+        "rank": 16,
         "last_rank": 20,
         "manager": "Charles Lesmana",
         "team": "Les Intouchables",
         "entry_id": 338097,
         "total": 1097,
         "event_total": 75
-      },
-      {
-        "rank": 16,
-        "last_rank": 12,
-        "manager": "Chiraag Keswani",
-        "team": "Ckeswani's XI",
-        "entry_id": 248046,
-        "total": 1094,
-        "event_total": 47
       },
       {
         "rank": 17,
@@ -428,8 +428,8 @@
         "manager": "Karan Khosla",
         "team": "Jinja's Safari",
         "entry_id": 2123666,
-        "total": 1087,
-        "event_total": 75
+        "total": 1089,
+        "event_total": 77
       },
       {
         "rank": 21,
@@ -437,8 +437,8 @@
         "manager": "Hitesh Mahbubani",
         "team": "Goalbusters",
         "entry_id": 2934189,
-        "total": 1079,
-        "event_total": 54
+        "total": 1081,
+        "event_total": 56
       },
       {
         "rank": 22,
@@ -599,8 +599,8 @@
         "manager": "Dayne De Melo",
         "team": "Gross Misconduct",
         "entry_id": 171383,
-        "total": 1028,
-        "event_total": 65
+        "total": 1032,
+        "event_total": 69
       },
       {
         "rank": 40,
@@ -635,8 +635,8 @@
         "manager": "Jonathan Lobo",
         "team": "Jonathan's Team",
         "entry_id": 14828,
-        "total": 1012,
-        "event_total": 50
+        "total": 1016,
+        "event_total": 54
       },
       {
         "rank": 44,
@@ -649,21 +649,21 @@
       },
       {
         "rank": 45,
+        "last_rank": 46,
+        "manager": "Hitesh Singh",
+        "team": "Not Too Xabi",
+        "entry_id": 3323643,
+        "total": 1006,
+        "event_total": 55
+      },
+      {
+        "rank": 46,
         "last_rank": 48,
         "manager": "Gajendra Khand",
         "team": "Gajendra united",
         "entry_id": 835924,
         "total": 1003,
         "event_total": 59
-      },
-      {
-        "rank": 46,
-        "last_rank": 46,
-        "manager": "Hitesh Singh",
-        "team": "Not Too Xabi",
-        "entry_id": 3323643,
-        "total": 1002,
-        "event_total": 51
       },
       {
         "rank": 47,
@@ -680,8 +680,8 @@
         "manager": "Deepu Narwani",
         "team": "FC BOSS THA",
         "entry_id": 1657008,
-        "total": 988,
-        "event_total": 28
+        "total": 992,
+        "event_total": 32
       },
       {
         "rank": 49,
@@ -689,26 +689,26 @@
         "manager": "Mohit Mirpuri",
         "team": "LION CITY BALLERS",
         "entry_id": 3080011,
-        "total": 987,
-        "event_total": 39
+        "total": 991,
+        "event_total": 43
       },
       {
         "rank": 50,
+        "last_rank": 49,
+        "manager": "Ajay Yeleswaram",
+        "team": "Relegated",
+        "entry_id": 1257763,
+        "total": 984,
+        "event_total": 47
+      },
+      {
+        "rank": 51,
         "last_rank": 53,
         "manager": "Jasvin Seera",
         "team": "Seera Squad",
         "entry_id": 6526117,
         "total": 983,
         "event_total": 75
-      },
-      {
-        "rank": 51,
-        "last_rank": 49,
-        "manager": "Ajay Yeleswaram",
-        "team": "Relegated",
-        "entry_id": 1257763,
-        "total": 982,
-        "event_total": 45
       },
       {
         "rank": 52,
@@ -734,8 +734,8 @@
         "manager": "M Suudi",
         "team": "Cakdes FPL",
         "entry_id": 17640,
-        "total": 952,
-        "event_total": 33
+        "total": 954,
+        "event_total": 35
       },
       {
         "rank": 55,
@@ -770,8 +770,8 @@
         "manager": "Sanjev Rama",
         "team": "Jippy's",
         "entry_id": 6924233,
-        "total": 891,
-        "event_total": 54
+        "total": 895,
+        "event_total": 58
       },
       {
         "rank": 59,
