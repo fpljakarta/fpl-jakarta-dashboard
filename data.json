@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:53:15+00:00",
+  "generated_at": "2026-12-27T18:27:55+00:00",
   "current_gameweek": 17,
   "next_gameweek": 18,
   "next_deadline": "2026-12-29T18:00:00Z",
@@ -770,8 +770,8 @@
         "manager": "Sanjev Rama",
         "team": "Jippy's",
         "entry_id": 6924233,
-        "total": 898,
-        "event_total": 61
+        "total": 900,
+        "event_total": 63
       },
       {
         "rank": 59,
