@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:37:33+00:00",
+  "generated_at": "2026-12-28T12:01:01+00:00",
   "current_gameweek": 17,
   "next_gameweek": 18,
   "next_deadline": "2026-12-29T18:00:00Z",
@@ -66,8 +66,8 @@
         "manager": "Xerxis Desai",
         "team": "Bay City Ballers",
         "entry_id": 29071,
-        "total": 1105,
-        "event_total": 63
+        "total": 1107,
+        "event_total": 65
       },
       {
         "rank": 7,
@@ -201,8 +201,8 @@
         "manager": "Sagar Paleja",
         "team": "Jai Shree Krishna",
         "entry_id": 479311,
-        "total": 1017,
-        "event_total": 57
+        "total": 1018,
+        "event_total": 58
       },
       {
         "rank": 22,
@@ -228,8 +228,8 @@
         "manager": "Deepu Narwani",
         "team": "FC BOSS THA",
         "entry_id": 1657008,
-        "total": 1000,
-        "event_total": 40
+        "total": 1001,
+        "event_total": 41
       },
       {
         "rank": 25,
@@ -347,8 +347,8 @@
         "manager": "Siddarth Kaul",
         "team": "sidskids",
         "entry_id": 11184,
-        "total": 1115,
-        "event_total": 62
+        "total": 1117,
+        "event_total": 64
       },
       {
         "rank": 12,
@@ -365,8 +365,8 @@
         "manager": "Xerxis Desai",
         "team": "Bay City Ballers",
         "entry_id": 29071,
-        "total": 1105,
-        "event_total": 63
+        "total": 1107,
+        "event_total": 65
       },
       {
         "rank": 14,
@@ -460,21 +460,21 @@
       },
       {
         "rank": 24,
+        "last_rank": 21,
+        "manager": "Neel Dadlani",
+        "team": "NDFC",
+        "entry_id": 1427203,
+        "total": 1074,
+        "event_total": 54
+      },
+      {
+        "rank": 24,
         "last_rank": 25,
         "manager": "Prashan Harjani",
         "team": "Pineapple Delight",
         "entry_id": 6104023,
         "total": 1074,
         "event_total": 65
-      },
-      {
-        "rank": 25,
-        "last_rank": 21,
-        "manager": "Neel Dadlani",
-        "team": "NDFC",
-        "entry_id": 1427203,
-        "total": 1073,
-        "event_total": 53
       },
       {
         "rank": 26,
@@ -487,21 +487,21 @@
       },
       {
         "rank": 27,
+        "last_rank": 22,
+        "manager": "Indar Dhaliwal",
+        "team": "Daylight Brobbery",
+        "entry_id": 754628,
+        "total": 1069,
+        "event_total": 49
+      },
+      {
+        "rank": 27,
         "last_rank": 31,
         "manager": "Vishal Lakhiani",
         "team": "Vish Fish",
         "entry_id": 1440618,
         "total": 1069,
         "event_total": 79
-      },
-      {
-        "rank": 28,
-        "last_rank": 22,
-        "manager": "Indar Dhaliwal",
-        "team": "Daylight Brobbery",
-        "entry_id": 754628,
-        "total": 1068,
-        "event_total": 48
       },
       {
         "rank": 29,
@@ -640,21 +640,21 @@
       },
       {
         "rank": 44,
-        "last_rank": 43,
-        "manager": "Sagar Paleja",
-        "team": "Jai Shree Krishna",
-        "entry_id": 479311,
-        "total": 1017,
-        "event_total": 57
-      },
-      {
-        "rank": 45,
         "last_rank": 46,
         "manager": "Hitesh Singh",
         "team": "Not Too Xabi",
         "entry_id": 3323643,
-        "total": 1014,
-        "event_total": 63
+        "total": 1022,
+        "event_total": 71
+      },
+      {
+        "rank": 45,
+        "last_rank": 43,
+        "manager": "Sagar Paleja",
+        "team": "Jai Shree Krishna",
+        "entry_id": 479311,
+        "total": 1018,
+        "event_total": 58
       },
       {
         "rank": 46,
@@ -689,8 +689,8 @@
         "manager": "Deepu Narwani",
         "team": "FC BOSS THA",
         "entry_id": 1657008,
-        "total": 1000,
-        "event_total": 40
+        "total": 1001,
+        "event_total": 41
       },
       {
         "rank": 50,
@@ -739,21 +739,21 @@
       },
       {
         "rank": 55,
+        "last_rank": 55,
+        "manager": "Jeremy Oberoi",
+        "team": "Next Season FC",
+        "entry_id": 4127500,
+        "total": 953,
+        "event_total": 60
+      },
+      {
+        "rank": 56,
         "last_rank": 56,
         "manager": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
         "entry_id": 5408140,
         "total": 944,
         "event_total": 57
-      },
-      {
-        "rank": 56,
-        "last_rank": 55,
-        "manager": "Jeremy Oberoi",
-        "team": "Next Season FC",
-        "entry_id": 4127500,
-        "total": 944,
-        "event_total": 51
       },
       {
         "rank": 57,
@@ -770,8 +770,8 @@
         "manager": "Sanjev Rama",
         "team": "Jippy's",
         "entry_id": 6924233,
-        "total": 900,
-        "event_total": 63
+        "total": 902,
+        "event_total": 65
       },
       {
         "rank": 59,
