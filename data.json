@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:41:48+00:00",
+  "generated_at": "2026-12-29T22:16:30+00:00",
   "current_gameweek": 18,
   "next_gameweek": 19,
   "next_deadline": "2027-01-01T18:30:00Z",
@@ -192,8 +192,8 @@
         "manager": "Jonathan Lobo",
         "team": "Jonathan's Team",
         "entry_id": 14828,
-        "total": 1033,
-        "event_total": 13
+        "total": 1034,
+        "event_total": 14
       },
       {
         "rank": 21,
@@ -201,8 +201,8 @@
         "manager": "Mohit Mirpuri",
         "team": "LION CITY BALLERS",
         "entry_id": 3080011,
-        "total": 1029,
-        "event_total": 20
+        "total": 1030,
+        "event_total": 21
       },
       {
         "rank": 22,
@@ -644,8 +644,8 @@
         "manager": "Jonathan Lobo",
         "team": "Jonathan's Team",
         "entry_id": 14828,
-        "total": 1033,
-        "event_total": 13
+        "total": 1034,
+        "event_total": 14
       },
       {
         "rank": 45,
@@ -653,8 +653,8 @@
         "manager": "Mohit Mirpuri",
         "team": "LION CITY BALLERS",
         "entry_id": 3080011,
-        "total": 1029,
-        "event_total": 20
+        "total": 1030,
+        "event_total": 21
       },
       {
         "rank": 46,
@@ -779,8 +779,8 @@
         "manager": "Anoop Vaswani",
         "team": "Beer Kings",
         "entry_id": 3624633,
-        "total": 898,
-        "event_total": 9
+        "total": 899,
+        "event_total": 10
       }
     ]
   },
