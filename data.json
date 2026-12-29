@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:32:02+00:00",
+  "generated_at": "2026-12-29T21:07:05+00:00",
   "current_gameweek": 18,
   "next_gameweek": 19,
   "next_deadline": "2027-01-01T18:30:00Z",
@@ -21,8 +21,8 @@
         "manager": "Sanchit Suri",
         "team": "WinterisHere!",
         "entry_id": 72045,
-        "total": 1205,
-        "event_total": 12
+        "total": 1215,
+        "event_total": 22
       },
       {
         "rank": 2,
@@ -30,8 +30,8 @@
         "manager": "Prashant Chainani",
         "team": "HighOnHouse",
         "entry_id": 2849972,
-        "total": 1172,
-        "event_total": 20
+        "total": 1177,
+        "event_total": 25
       },
       {
         "rank": 3,
@@ -39,8 +39,8 @@
         "manager": "Gautam Vassanmal",
         "team": "GV9",
         "entry_id": 24602,
-        "total": 1154,
-        "event_total": 19
+        "total": 1165,
+        "event_total": 30
       },
       {
         "rank": 4,
@@ -48,8 +48,8 @@
         "manager": "S M",
         "team": "I Know Nothing",
         "entry_id": 2202,
-        "total": 1132,
-        "event_total": 15
+        "total": 1138,
+        "event_total": 21
       },
       {
         "rank": 5,
@@ -57,8 +57,8 @@
         "manager": "Neeraj Narwani",
         "team": "Gampang Bro",
         "entry_id": 863474,
-        "total": 1125,
-        "event_total": 11
+        "total": 1130,
+        "event_total": 16
       },
       {
         "rank": 6,
@@ -66,8 +66,8 @@
         "manager": "Xerxis Desai",
         "team": "Bay City Ballers",
         "entry_id": 29071,
-        "total": 1122,
-        "event_total": 15
+        "total": 1128,
+        "event_total": 21
       },
       {
         "rank": 7,
@@ -75,35 +75,35 @@
         "manager": "Charles Lesmana",
         "team": "Les Intouchables",
         "entry_id": 338097,
-        "total": 1107,
-        "event_total": 10
+        "total": 1112,
+        "event_total": 15
       },
       {
         "rank": 8,
-        "last_rank": 7,
-        "manager": "Kunal Manwani",
-        "team": "Kloppite_6",
-        "entry_id": 3712006,
-        "total": 1103,
-        "event_total": 4
-      },
-      {
-        "rank": 9,
-        "last_rank": 10,
-        "manager": "Karan Khosla",
-        "team": "Jinja's Safari",
-        "entry_id": 2123666,
-        "total": 1100,
-        "event_total": 8
-      },
-      {
-        "rank": 10,
         "last_rank": 9,
         "manager": "Nikk Kadbet",
         "team": "Anfield Legends",
         "entry_id": 9279,
-        "total": 1098,
-        "event_total": 4
+        "total": 1110,
+        "event_total": 16
+      },
+      {
+        "rank": 9,
+        "last_rank": 7,
+        "manager": "Kunal Manwani",
+        "team": "Kloppite_6",
+        "entry_id": 3712006,
+        "total": 1109,
+        "event_total": 10
+      },
+      {
+        "rank": 10,
+        "last_rank": 10,
+        "manager": "Karan Khosla",
+        "team": "Jinja's Safari",
+        "entry_id": 2123666,
+        "total": 1103,
+        "event_total": 11
       },
       {
         "rank": 11,
@@ -111,8 +111,8 @@
         "manager": "Amrit Lakhiani",
         "team": "Pomfriterole FC",
         "entry_id": 3391935,
-        "total": 1082,
-        "event_total": 12
+        "total": 1088,
+        "event_total": 18
       },
       {
         "rank": 12,
@@ -120,8 +120,8 @@
         "manager": "Prashan Harjani",
         "team": "Pineapple Delight",
         "entry_id": 6104023,
-        "total": 1078,
-        "event_total": 4
+        "total": 1084,
+        "event_total": 10
       },
       {
         "rank": 13,
@@ -129,44 +129,44 @@
         "manager": "Vishal Lakhiani",
         "team": "Vish Fish",
         "entry_id": 1440618,
-        "total": 1073,
-        "event_total": 4
+        "total": 1076,
+        "event_total": 7
       },
       {
         "rank": 14,
-        "last_rank": 14,
-        "manager": "Sherwin Lee",
-        "team": "soteriapsalms",
-        "entry_id": 693910,
-        "total": 1069,
-        "event_total": 14
-      },
-      {
-        "rank": 15,
         "last_rank": 15,
         "manager": "Prakash Mahtani",
         "team": "400K Redemption Arc",
         "entry_id": 1004009,
-        "total": 1064,
-        "event_total": 12
+        "total": 1074,
+        "event_total": 22
+      },
+      {
+        "rank": 15,
+        "last_rank": 14,
+        "manager": "Sherwin Lee",
+        "team": "soteriapsalms",
+        "entry_id": 693910,
+        "total": 1071,
+        "event_total": 16
       },
       {
         "rank": 16,
-        "last_rank": 16,
-        "manager": "Juzer Saify",
-        "team": "JS FC",
-        "entry_id": 503301,
-        "total": 1061,
-        "event_total": 11
-      },
-      {
-        "rank": 17,
         "last_rank": 18,
         "manager": "Edward Angkasa",
         "team": "Juvenalis",
         "entry_id": 371869,
-        "total": 1060,
-        "event_total": 22
+        "total": 1067,
+        "event_total": 29
+      },
+      {
+        "rank": 17,
+        "last_rank": 16,
+        "manager": "Juzer Saify",
+        "team": "JS FC",
+        "entry_id": 503301,
+        "total": 1066,
+        "event_total": 16
       },
       {
         "rank": 18,
@@ -174,8 +174,8 @@
         "manager": "Sanjay Morani",
         "team": "Xisco Inferno FC",
         "entry_id": 3331264,
-        "total": 1052,
-        "event_total": 15
+        "total": 1054,
+        "event_total": 17
       },
       {
         "rank": 19,
@@ -183,8 +183,8 @@
         "manager": "Dayne De Melo",
         "team": "Gross Misconduct",
         "entry_id": 171383,
-        "total": 1051,
-        "event_total": 11
+        "total": 1053,
+        "event_total": 13
       },
       {
         "rank": 20,
@@ -192,8 +192,8 @@
         "manager": "Jonathan Lobo",
         "team": "Jonathan's Team",
         "entry_id": 14828,
-        "total": 1028,
-        "event_total": 8
+        "total": 1031,
+        "event_total": 11
       },
       {
         "rank": 21,
@@ -201,8 +201,8 @@
         "manager": "Mohit Mirpuri",
         "team": "LION CITY BALLERS",
         "entry_id": 3080011,
-        "total": 1020,
-        "event_total": 11
+        "total": 1030,
+        "event_total": 21
       },
       {
         "rank": 22,
@@ -210,26 +210,26 @@
         "manager": "Sagar Paleja",
         "team": "Jai Shree Krishna",
         "entry_id": 479311,
-        "total": 1018,
-        "event_total": 4
+        "total": 1024,
+        "event_total": 10
       },
       {
         "rank": 23,
-        "last_rank": 23,
-        "manager": "Lavesh Punjabi",
-        "team": "Punjabi United",
-        "entry_id": 20654,
-        "total": 1011,
-        "event_total": 7
-      },
-      {
-        "rank": 24,
         "last_rank": 24,
         "manager": "Deepu Narwani",
         "team": "FC BOSS THA",
         "entry_id": 1657008,
-        "total": 1007,
-        "event_total": 6
+        "total": 1014,
+        "event_total": 13
+      },
+      {
+        "rank": 24,
+        "last_rank": 23,
+        "manager": "Lavesh Punjabi",
+        "team": "Punjabi United",
+        "entry_id": 20654,
+        "total": 1013,
+        "event_total": 9
       },
       {
         "rank": 25,
@@ -237,8 +237,8 @@
         "manager": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
         "entry_id": 5408140,
-        "total": 951,
-        "event_total": 7
+        "total": 953,
+        "event_total": 9
       },
       {
         "rank": 26,
@@ -246,8 +246,8 @@
         "manager": "joachim chia",
         "team": "brotatogyokeres",
         "entry_id": 4712875,
-        "total": 942,
-        "event_total": 8
+        "total": 945,
+        "event_total": 11
       }
     ],
     "main": [
@@ -257,8 +257,8 @@
         "manager": "Sanchit Suri",
         "team": "WinterisHere!",
         "entry_id": 72045,
-        "total": 1205,
-        "event_total": 12
+        "total": 1215,
+        "event_total": 22
       },
       {
         "rank": 2,
@@ -266,8 +266,8 @@
         "manager": "Prashant Chainani",
         "team": "HighOnHouse",
         "entry_id": 2849972,
-        "total": 1172,
-        "event_total": 20
+        "total": 1177,
+        "event_total": 25
       },
       {
         "rank": 3,
@@ -275,17 +275,17 @@
         "manager": "Bharat Lakhwani",
         "team": "Bpl",
         "entry_id": 5717595,
-        "total": 1163,
-        "event_total": 16
+        "total": 1170,
+        "event_total": 23
       },
       {
         "rank": 4,
-        "last_rank": 4,
-        "manager": "Paras Lalwani",
-        "team": "FC Pain Chaud",
-        "entry_id": 679630,
-        "total": 1155,
-        "event_total": 14
+        "last_rank": 7,
+        "manager": "Gautam Vassanmal",
+        "team": "GV9",
+        "entry_id": 24602,
+        "total": 1165,
+        "event_total": 30
       },
       {
         "rank": 5,
@@ -293,8 +293,8 @@
         "manager": "Draking Ngaditono",
         "team": "Enerzy",
         "entry_id": 2552235,
-        "total": 1154,
-        "event_total": 15
+        "total": 1160,
+        "event_total": 21
       },
       {
         "rank": 5,
@@ -302,53 +302,53 @@
         "manager": "Akshay Melwani",
         "team": "Test",
         "entry_id": 6889469,
-        "total": 1154,
-        "event_total": 15
+        "total": 1160,
+        "event_total": 21
       },
       {
         "rank": 7,
         "last_rank": 7,
-        "manager": "Gautam Vassanmal",
-        "team": "GV9",
-        "entry_id": 24602,
-        "total": 1154,
-        "event_total": 19
-      },
-      {
-        "rank": 8,
-        "last_rank": 7,
         "manager": "Rahul Nanwani",
         "team": "Rahul Nanwani FC",
         "entry_id": 3986012,
-        "total": 1150,
+        "total": 1157,
+        "event_total": 22
+      },
+      {
+        "rank": 8,
+        "last_rank": 4,
+        "manager": "Paras Lalwani",
+        "team": "FC Pain Chaud",
+        "entry_id": 679630,
+        "total": 1156,
         "event_total": 15
       },
       {
         "rank": 9,
-        "last_rank": 9,
-        "manager": "S M",
-        "team": "I Know Nothing",
-        "entry_id": 2202,
-        "total": 1132,
-        "event_total": 15
-      },
-      {
-        "rank": 10,
-        "last_rank": 9,
-        "manager": "Nitin Nathani",
-        "team": "Untouchables",
-        "entry_id": 3721681,
-        "total": 1132,
-        "event_total": 15
-      },
-      {
-        "rank": 11,
         "last_rank": 11,
         "manager": "Siddarth Kaul",
         "team": "sidskids",
         "entry_id": 11184,
-        "total": 1129,
-        "event_total": 12
+        "total": 1140,
+        "event_total": 23
+      },
+      {
+        "rank": 10,
+        "last_rank": 9,
+        "manager": "S M",
+        "team": "I Know Nothing",
+        "entry_id": 2202,
+        "total": 1138,
+        "event_total": 21
+      },
+      {
+        "rank": 11,
+        "last_rank": 9,
+        "manager": "Nitin Nathani",
+        "team": "Untouchables",
+        "entry_id": 3721681,
+        "total": 1138,
+        "event_total": 21
       },
       {
         "rank": 12,
@@ -356,8 +356,8 @@
         "manager": "Neeraj Narwani",
         "team": "Gampang Bro",
         "entry_id": 863474,
-        "total": 1125,
-        "event_total": 11
+        "total": 1130,
+        "event_total": 16
       },
       {
         "rank": 13,
@@ -365,8 +365,8 @@
         "manager": "Xerxis Desai",
         "team": "Bay City Ballers",
         "entry_id": 29071,
-        "total": 1122,
-        "event_total": 15
+        "total": 1128,
+        "event_total": 21
       },
       {
         "rank": 14,
@@ -374,71 +374,71 @@
         "manager": "Chiraag Keswani",
         "team": "Ckeswani's XI",
         "entry_id": 248046,
-        "total": 1118,
-        "event_total": 14
+        "total": 1124,
+        "event_total": 20
       },
       {
         "rank": 15,
-        "last_rank": 15,
-        "manager": "Rishabh Mehta",
-        "team": "PepMasterclass",
-        "entry_id": 4111970,
-        "total": 1109,
-        "event_total": 7
-      },
-      {
-        "rank": 16,
         "last_rank": 18,
         "manager": "Rayan Hamza",
         "team": "Zarks",
         "entry_id": 2805634,
-        "total": 1107,
-        "event_total": 11
+        "total": 1116,
+        "event_total": 20
       },
       {
-        "rank": 17,
+        "rank": 16,
         "last_rank": 17,
         "manager": "Charles Lesmana",
         "team": "Les Intouchables",
         "entry_id": 338097,
-        "total": 1107,
+        "total": 1112,
+        "event_total": 15
+      },
+      {
+        "rank": 16,
+        "last_rank": 15,
+        "manager": "Rishabh Mehta",
+        "team": "PepMasterclass",
+        "entry_id": 4111970,
+        "total": 1112,
         "event_total": 10
       },
       {
         "rank": 18,
-        "last_rank": 16,
-        "manager": "Kunal Manwani",
-        "team": "Kloppite_6",
-        "entry_id": 3712006,
-        "total": 1103,
-        "event_total": 4
-      },
-      {
-        "rank": 19,
-        "last_rank": 22,
-        "manager": "Hitesh Mahbubani",
-        "team": "Goalbusters",
-        "entry_id": 2934189,
-        "total": 1101,
-        "event_total": 15
-      },
-      {
-        "rank": 20,
-        "last_rank": 20,
-        "manager": "Karan Khosla",
-        "team": "Jinja's Safari",
-        "entry_id": 2123666,
-        "total": 1100,
-        "event_total": 8
-      },
-      {
-        "rank": 21,
         "last_rank": 19,
         "manager": "Nikk Kadbet",
         "team": "Anfield Legends",
         "entry_id": 9279,
-        "total": 1098,
-        "event_total": 4
+        "total": 1110,
+        "event_total": 16
+      },
+      {
+        "rank": 19,
+        "last_rank": 16,
+        "manager": "Kunal Manwani",
+        "team": "Kloppite_6",
+        "entry_id": 3712006,
+        "total": 1109,
+        "event_total": 10
+      },
+      {
+        "rank": 20,
+        "last_rank": 22,
+        "manager": "Hitesh Mahbubani",
+        "team": "Goalbusters",
+        "entry_id": 2934189,
+        "total": 1107,
+        "event_total": 21
+      },
+      {
+        "rank": 21,
+        "last_rank": 20,
+        "manager": "Karan Khosla",
+        "team": "Jinja's Safari",
+        "entry_id": 2123666,
+        "total": 1103,
+        "event_total": 11
       },
       {
         "rank": 22,
@@ -446,8 +446,8 @@
         "manager": "Kevin Raymond",
         "team": "Gunners United",
         "entry_id": 5199728,
-        "total": 1096,
-        "event_total": 9
+        "total": 1095,
+        "event_total": 8
       },
       {
         "rank": 23,
@@ -455,8 +455,8 @@
         "manager": "Indar Dhaliwal",
         "team": "Daylight Brobbery",
         "entry_id": 754628,
-        "total": 1085,
-        "event_total": 16
+        "total": 1092,
+        "event_total": 23
       },
       {
         "rank": 24,
@@ -464,8 +464,8 @@
         "manager": "Neel Dadlani",
         "team": "NDFC",
         "entry_id": 1427203,
-        "total": 1082,
-        "event_total": 8
+        "total": 1089,
+        "event_total": 15
       },
       {
         "rank": 25,
@@ -473,35 +473,35 @@
         "manager": "Amrit Lakhiani",
         "team": "Pomfriterole FC",
         "entry_id": 3391935,
-        "total": 1082,
-        "event_total": 12
+        "total": 1088,
+        "event_total": 18
       },
       {
         "rank": 26,
-        "last_rank": 23,
-        "manager": "Joanda Febrian",
-        "team": "DBM FC",
-        "entry_id": 822879,
-        "total": 1080,
-        "event_total": 3
-      },
-      {
-        "rank": 27,
         "last_rank": 24,
         "manager": "Prashan Harjani",
         "team": "Pineapple Delight",
         "entry_id": 6104023,
-        "total": 1078,
-        "event_total": 4
+        "total": 1084,
+        "event_total": 10
       },
       {
-        "rank": 28,
+        "rank": 27,
         "last_rank": 29,
         "manager": "Win Win",
         "team": "Kalimasada FC",
         "entry_id": 3005141,
-        "total": 1076,
-        "event_total": 11
+        "total": 1081,
+        "event_total": 16
+      },
+      {
+        "rank": 28,
+        "last_rank": 23,
+        "manager": "Joanda Febrian",
+        "team": "DBM FC",
+        "entry_id": 822879,
+        "total": 1081,
+        "event_total": 4
       },
       {
         "rank": 29,
@@ -509,26 +509,26 @@
         "manager": "Vishal Lakhiani",
         "team": "Vish Fish",
         "entry_id": 1440618,
-        "total": 1073,
-        "event_total": 4
+        "total": 1076,
+        "event_total": 7
       },
       {
         "rank": 30,
-        "last_rank": 31,
-        "manager": "Sherwin Lee",
-        "team": "soteriapsalms",
-        "entry_id": 693910,
-        "total": 1069,
-        "event_total": 14
-      },
-      {
-        "rank": 31,
         "last_rank": 30,
         "manager": "Abhishek Keswani",
         "team": "Usual Suspects",
         "entry_id": 26047,
-        "total": 1069,
-        "event_total": 8
+        "total": 1076,
+        "event_total": 15
+      },
+      {
+        "rank": 31,
+        "last_rank": 32,
+        "manager": "Prakash Mahtani",
+        "team": "400K Redemption Arc",
+        "entry_id": 1004009,
+        "total": 1074,
+        "event_total": 22
       },
       {
         "rank": 32,
@@ -536,44 +536,44 @@
         "manager": "Rohan Kalwani",
         "team": "-4 Builds Carrickter",
         "entry_id": 3822923,
-        "total": 1065,
+        "total": 1072,
+        "event_total": 23
+      },
+      {
+        "rank": 33,
+        "last_rank": 31,
+        "manager": "Sherwin Lee",
+        "team": "soteriapsalms",
+        "entry_id": 693910,
+        "total": 1071,
         "event_total": 16
       },
       {
-        "rank": 33,
-        "last_rank": 32,
-        "manager": "Prakash Mahtani",
-        "team": "400K Redemption Arc",
-        "entry_id": 1004009,
-        "total": 1064,
-        "event_total": 12
-      },
-      {
-        "rank": 33,
+        "rank": 34,
         "last_rank": 32,
         "manager": "Jevesh Vatvani",
         "team": "YNWA",
         "entry_id": 6552691,
-        "total": 1064,
-        "event_total": 12
+        "total": 1070,
+        "event_total": 18
       },
       {
         "rank": 35,
-        "last_rank": 34,
-        "manager": "Juzer Saify",
-        "team": "JS FC",
-        "entry_id": 503301,
-        "total": 1061,
-        "event_total": 11
-      },
-      {
-        "rank": 36,
         "last_rank": 38,
         "manager": "Edward Angkasa",
         "team": "Juvenalis",
         "entry_id": 371869,
-        "total": 1060,
-        "event_total": 22
+        "total": 1067,
+        "event_total": 29
+      },
+      {
+        "rank": 36,
+        "last_rank": 34,
+        "manager": "Juzer Saify",
+        "team": "JS FC",
+        "entry_id": 503301,
+        "total": 1066,
+        "event_total": 16
       },
       {
         "rank": 37,
@@ -581,8 +581,8 @@
         "manager": "Sanjay Morani",
         "team": "Xisco Inferno FC",
         "entry_id": 3331264,
-        "total": 1052,
-        "event_total": 15
+        "total": 1054,
+        "event_total": 17
       },
       {
         "rank": 38,
@@ -590,8 +590,8 @@
         "manager": "Dayne De Melo",
         "team": "Gross Misconduct",
         "entry_id": 171383,
-        "total": 1051,
-        "event_total": 11
+        "total": 1053,
+        "event_total": 13
       },
       {
         "rank": 39,
@@ -608,26 +608,26 @@
         "manager": "Rachman Witarlan",
         "team": "FC Milanello",
         "entry_id": 1165190,
-        "total": 1041,
-        "event_total": 17
+        "total": 1048,
+        "event_total": 24
       },
       {
         "rank": 41,
-        "last_rank": 40,
-        "manager": "Suraj Topandasani",
-        "team": "Londonal FC",
-        "entry_id": 431772,
-        "total": 1040,
-        "event_total": 14
-      },
-      {
-        "rank": 42,
         "last_rank": 43,
         "manager": "Ashwin Mulani",
         "team": "Balon D'orgu",
         "entry_id": 4294662,
-        "total": 1032,
-        "event_total": 10
+        "total": 1041,
+        "event_total": 19
+      },
+      {
+        "rank": 42,
+        "last_rank": 40,
+        "manager": "Suraj Topandasani",
+        "team": "Londonal FC",
+        "entry_id": 431772,
+        "total": 1041,
+        "event_total": 15
       },
       {
         "rank": 43,
@@ -635,8 +635,8 @@
         "manager": "Hitesh Singh",
         "team": "Not Too Xabi",
         "entry_id": 3323643,
-        "total": 1032,
-        "event_total": 10
+        "total": 1035,
+        "event_total": 13
       },
       {
         "rank": 44,
@@ -644,8 +644,8 @@
         "manager": "Jonathan Lobo",
         "team": "Jonathan's Team",
         "entry_id": 14828,
-        "total": 1028,
-        "event_total": 8
+        "total": 1031,
+        "event_total": 11
       },
       {
         "rank": 45,
@@ -653,8 +653,8 @@
         "manager": "Mohit Mirpuri",
         "team": "LION CITY BALLERS",
         "entry_id": 3080011,
-        "total": 1020,
-        "event_total": 11
+        "total": 1030,
+        "event_total": 21
       },
       {
         "rank": 46,
@@ -662,8 +662,8 @@
         "manager": "Sagar Paleja",
         "team": "Jai Shree Krishna",
         "entry_id": 479311,
-        "total": 1018,
-        "event_total": 4
+        "total": 1024,
+        "event_total": 10
       },
       {
         "rank": 47,
@@ -671,26 +671,26 @@
         "manager": "Gajendra Khand",
         "team": "Gajendra united",
         "entry_id": 835924,
-        "total": 1012,
-        "event_total": 9
+        "total": 1021,
+        "event_total": 18
       },
       {
         "rank": 48,
-        "last_rank": 47,
-        "manager": "Lavesh Punjabi",
-        "team": "Punjabi United",
-        "entry_id": 20654,
-        "total": 1011,
-        "event_total": 7
-      },
-      {
-        "rank": 49,
         "last_rank": 49,
         "manager": "Deepu Narwani",
         "team": "FC BOSS THA",
         "entry_id": 1657008,
-        "total": 1007,
-        "event_total": 6
+        "total": 1014,
+        "event_total": 13
+      },
+      {
+        "rank": 49,
+        "last_rank": 47,
+        "manager": "Lavesh Punjabi",
+        "team": "Punjabi United",
+        "entry_id": 20654,
+        "total": 1013,
+        "event_total": 9
       },
       {
         "rank": 50,
@@ -698,8 +698,8 @@
         "manager": "Jasvin Seera",
         "team": "Seera Squad",
         "entry_id": 6526117,
-        "total": 1001,
-        "event_total": 16
+        "total": 1004,
+        "event_total": 19
       },
       {
         "rank": 51,
@@ -707,8 +707,8 @@
         "manager": "Ajay Yeleswaram",
         "team": "Relegated",
         "entry_id": 1257763,
-        "total": 997,
-        "event_total": 8
+        "total": 1004,
+        "event_total": 15
       },
       {
         "rank": 52,
@@ -725,8 +725,8 @@
         "manager": "M Suudi",
         "team": "Cakdes FPL",
         "entry_id": 17640,
-        "total": 976,
-        "event_total": 3
+        "total": 978,
+        "event_total": 5
       },
       {
         "rank": 54,
@@ -743,8 +743,8 @@
         "manager": "Jeremy Oberoi",
         "team": "Next Season FC",
         "entry_id": 4127500,
-        "total": 967,
-        "event_total": 14
+        "total": 968,
+        "event_total": 15
       },
       {
         "rank": 56,
@@ -752,8 +752,8 @@
         "manager": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
         "entry_id": 5408140,
-        "total": 951,
-        "event_total": 7
+        "total": 953,
+        "event_total": 9
       },
       {
         "rank": 57,
@@ -761,8 +761,8 @@
         "manager": "joachim chia",
         "team": "brotatogyokeres",
         "entry_id": 4712875,
-        "total": 942,
-        "event_total": 8
+        "total": 945,
+        "event_total": 11
       },
       {
         "rank": 58,
@@ -779,8 +779,8 @@
         "manager": "Anoop Vaswani",
         "team": "Beer Kings",
         "entry_id": 3624633,
-        "total": 891,
-        "event_total": 2
+        "total": 895,
+        "event_total": 6
       }
     ]
   },
