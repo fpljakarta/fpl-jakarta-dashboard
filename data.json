@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:16:30+00:00",
+  "generated_at": "2026-12-30T01:31:20+00:00",
   "current_gameweek": 18,
   "next_gameweek": 19,
   "next_deadline": "2027-01-01T18:30:00Z",
@@ -1072,9 +1072,9 @@
       },
       {
         "gw": 18,
-        "manager": "Sanchit Suri",
-        "team": "WinterisHere!",
-        "points": 0
+        "manager": "Gautam Vassanmal",
+        "team": "GV9",
+        "points": 34
       }
     ],
     "main": [
@@ -1182,9 +1182,9 @@
       },
       {
         "gw": 18,
-        "manager": "Sanchit Suri",
-        "team": "WinterisHere!",
-        "points": 0
+        "manager": "Gautam Vassanmal",
+        "team": "GV9",
+        "points": 34
       }
     ]
   },
