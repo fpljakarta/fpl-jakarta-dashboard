@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:51:49+00:00",
+  "generated_at": "2026-12-31T16:11:55+00:00",
   "current_gameweek": 18,
   "next_gameweek": 19,
   "next_deadline": "2027-01-01T18:30:00Z",
@@ -246,8 +246,8 @@
         "manager": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
         "entry_id": 5408140,
-        "total": 983,
-        "event_total": 39
+        "total": 988,
+        "event_total": 44
       }
     ],
     "main": [
@@ -410,8 +410,8 @@
         "manager": "Rishabh Mehta",
         "team": "PepMasterclass",
         "entry_id": 4111970,
-        "total": 1169,
-        "event_total": 67
+        "total": 1168,
+        "event_total": 66
       },
       {
         "rank": 19,
@@ -523,6 +523,15 @@
       },
       {
         "rank": 31,
+        "last_rank": 36,
+        "manager": "Sagar Sadarangani",
+        "team": "cole me palmer",
+        "entry_id": 3435396,
+        "total": 1133,
+        "event_total": 85
+      },
+      {
+        "rank": 32,
         "last_rank": 23,
         "manager": "Joanda Febrian",
         "team": "DBM FC",
@@ -531,22 +540,13 @@
         "event_total": 56
       },
       {
-        "rank": 32,
+        "rank": 33,
         "last_rank": 32,
         "manager": "Jevesh Vatvani",
         "team": "YNWA",
         "entry_id": 6552691,
         "total": 1131,
         "event_total": 79
-      },
-      {
-        "rank": 33,
-        "last_rank": 36,
-        "manager": "Sagar Sadarangani",
-        "team": "cole me palmer",
-        "entry_id": 3435396,
-        "total": 1131,
-        "event_total": 83
       },
       {
         "rank": 34,
@@ -680,8 +680,8 @@
         "manager": "Michael Kenneth",
         "team": "Pool4life",
         "entry_id": 8019077,
-        "total": 1073,
-        "event_total": 93
+        "total": 1075,
+        "event_total": 95
       },
       {
         "rank": 49,
@@ -730,6 +730,15 @@
       },
       {
         "rank": 54,
+        "last_rank": 53,
+        "manager": "M Suudi",
+        "team": "Cakdes FPL",
+        "entry_id": 17640,
+        "total": 1018,
+        "event_total": 45
+      },
+      {
+        "rank": 55,
         "last_rank": 57,
         "manager": "joachim chia",
         "team": "brotatogyokeres",
@@ -738,22 +747,13 @@
         "event_total": 75
       },
       {
-        "rank": 55,
-        "last_rank": 53,
-        "manager": "M Suudi",
-        "team": "Cakdes FPL",
-        "entry_id": 17640,
-        "total": 1009,
-        "event_total": 36
-      },
-      {
         "rank": 56,
         "last_rank": 55,
         "manager": "Jeremy Oberoi",
         "team": "Next Season FC",
         "entry_id": 4127500,
-        "total": 994,
-        "event_total": 41
+        "total": 998,
+        "event_total": 45
       },
       {
         "rank": 57,
@@ -761,8 +761,8 @@
         "manager": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
         "entry_id": 5408140,
-        "total": 983,
-        "event_total": 39
+        "total": 988,
+        "event_total": 44
       },
       {
         "rank": 58,
@@ -770,8 +770,8 @@
         "manager": "Sanjev Rama",
         "team": "Jippy's",
         "entry_id": 6924233,
-        "total": 947,
-        "event_total": 45
+        "total": 950,
+        "event_total": 48
       },
       {
         "rank": 59,
@@ -779,8 +779,8 @@
         "manager": "Anoop Vaswani",
         "team": "Beer Kings",
         "entry_id": 3624633,
-        "total": 926,
-        "event_total": 37
+        "total": 928,
+        "event_total": 39
       }
     ]
   },
@@ -873,6 +873,14 @@
         "manager": null,
         "team": null,
         "points": null
+      },
+      {
+        "month": "New Year League",
+        "started": false,
+        "settled": false,
+        "manager": null,
+        "team": null,
+        "points": null
       }
     ],
     "main": [
@@ -959,6 +967,14 @@
       {
         "month": "Festive Fixtures",
         "started": true,
+        "settled": false,
+        "manager": null,
+        "team": null,
+        "points": null
+      },
+      {
+        "month": "New Year League",
+        "started": false,
         "settled": false,
         "manager": null,
         "team": null,
@@ -1074,7 +1090,7 @@
         "gw": 18,
         "manager": "Deepu Narwani",
         "team": "FC BOSS THA",
-        "points": 109
+        "points": 104
       }
     ],
     "main": [
@@ -1184,7 +1200,7 @@
         "gw": 18,
         "manager": "Deepu Narwani",
         "team": "FC BOSS THA",
-        "points": 109
+        "points": 104
       }
     ]
   },
